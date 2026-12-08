@@ -1,0 +1,115 @@
+part_id,category,brand,model,condition,grade,price_idr,socket,memory_type,cores,threads,base_ghz,boost_ghz,tdp_w,memory_slots,max_memory_gb,module_gb,form_factor,cpu_count_supported,sata_ports,m2_slots,u2_ports,pcie_slots,onboard_nic_gbps,ipmi,storage_type,interface,drive_form,capacity_gb,plp,workload_rating,wattage,efficiency,chassis_type,rack_units,bays_35,bays_25,psu_included_w,psu_redundant,max_cooler_height_mm,gpu_support,max_gpu_length_mm,max_gpus,cooler_height_mm,nic_speed_gbps,nic_ports,nic_port_type,low_profile,hba_ports,raid_hw,vram_gb,gpu_length_mm,gpu_slot_width,gpu_cooling,ups_va,ups_watt,rack_mountable,price_source,price_checked
+CPU-001,cpu,Intel,Xeon E5-2680 v4,bekas,enterprise,450000,LGA2011-3,DDR4_RDIMM,14.0,28.0,2.4,3.3,120.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-002,cpu,Intel,Xeon E5-2697 v4,bekas,enterprise,1100000,LGA2011-3,DDR4_RDIMM,18.0,36.0,2.3,3.6,145.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-003,cpu,Intel,Xeon E-2414,baru,enterprise,3600000,LGA1700,DDR5_UDIMM_ECC,4.0,4.0,2.6,4.5,55.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-004,cpu,Intel,Xeon E-2436,baru,enterprise,5600000,LGA1700,DDR5_UDIMM_ECC,6.0,12.0,2.9,5.0,65.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-005,cpu,Intel,Xeon E-2488,baru,enterprise,10800000,LGA1700,DDR5_UDIMM_ECC,8.0,16.0,3.2,5.6,95.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-006,cpu,AMD,EPYC 4124P,baru,enterprise,3000000,AM5,DDR5_UDIMM_ECC,4.0,8.0,3.8,5.1,65.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-007,cpu,AMD,EPYC 4244P,baru,enterprise,4700000,AM5,DDR5_UDIMM_ECC,6.0,12.0,3.8,5.1,65.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-008,cpu,AMD,EPYC 4344P,baru,enterprise,6500000,AM5,DDR5_UDIMM_ECC,8.0,16.0,3.8,5.3,65.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-009,cpu,AMD,EPYC 4464P,baru,enterprise,8000000,AM5,DDR5_UDIMM_ECC,12.0,24.0,3.7,5.4,65.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-010,cpu,AMD,EPYC 4564P,baru,enterprise,11800000,AM5,DDR5_UDIMM_ECC,16.0,32.0,4.5,5.7,170.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-011,cpu,Intel,Xeon Silver 4510,baru,enterprise,10800000,LGA4677,DDR5_RDIMM,12.0,24.0,2.4,4.1,150.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-012,cpu,Intel,Xeon Silver 4514Y,baru,enterprise,13500000,LGA4677,DDR5_RDIMM,16.0,32.0,2.0,3.4,150.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-013,cpu,Intel,Xeon Gold 6526Y,baru,enterprise,25000000,LGA4677,DDR5_RDIMM,16.0,32.0,2.8,3.9,195.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-014,cpu,Intel,Xeon Gold 6538Y+,baru,enterprise,50000000,LGA4677,DDR5_RDIMM,32.0,64.0,2.2,4.0,225.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-015,cpu,AMD,EPYC 9124,baru,enterprise,18500000,SP5,DDR5_RDIMM,16.0,32.0,3.0,3.7,200.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-016,cpu,AMD,EPYC 9224,baru,enterprise,29000000,SP5,DDR5_RDIMM,24.0,48.0,2.5,3.7,200.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-017,cpu,AMD,EPYC 9354,baru,enterprise,54000000,SP5,DDR5_RDIMM,32.0,64.0,3.25,3.8,280.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CPU-018,cpu,AMD,EPYC 9555,baru,enterprise,88000000,SP5,DDR5_RDIMM,64.0,128.0,3.2,4.4,360.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-001,motherboard,Huananzhi,X99-F8,baru,consumer,1900000,LGA2011-3,DDR4_RDIMM,,,,,,8.0,256.0,,ATX,1.0,10.0,1.0,0.0,3.0,1.0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-002,motherboard,Supermicro,X10SRL-F,bekas,enterprise,3600000,LGA2011-3,DDR4_RDIMM,,,,,,8.0,512.0,,ATX,1.0,10.0,0.0,0.0,7.0,1.0,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-003,motherboard,Supermicro,X10DRi,bekas,enterprise,4800000,LGA2011-3,DDR4_RDIMM,,,,,,16.0,1024.0,,EATX,2.0,10.0,0.0,0.0,6.0,1.0,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-004,motherboard,Supermicro,X13SCL-F,baru,enterprise,6600000,LGA1700,DDR5_UDIMM_ECC,,,,,,4.0,128.0,,mATX,1.0,4.0,2.0,0.0,2.0,1.0,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-005,motherboard,Supermicro,X13SAE-F,baru,enterprise,8200000,LGA1700,DDR5_UDIMM_ECC,,,,,,4.0,128.0,,ATX,1.0,8.0,3.0,0.0,3.0,1.0,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-006,motherboard,ASRock Rack,B650D4U,baru,enterprise,6900000,AM5,DDR5_UDIMM_ECC,,,,,,4.0,192.0,,mATX,1.0,4.0,2.0,0.0,2.0,1.0,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-007,motherboard,Supermicro,H13SAE-MF,baru,enterprise,7700000,AM5,DDR5_UDIMM_ECC,,,,,,4.0,192.0,,ATX,1.0,8.0,2.0,0.0,3.0,1.0,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-008,motherboard,ASRock Rack,B650D4U-2L2T,baru,enterprise,10500000,AM5,DDR5_UDIMM_ECC,,,,,,4.0,192.0,,mATX,1.0,4.0,2.0,0.0,2.0,10.0,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-009,motherboard,Supermicro,X13SEI-F,baru,enterprise,14500000,LGA4677,DDR5_RDIMM,,,,,,8.0,2048.0,,ATX,1.0,10.0,2.0,0.0,5.0,1.0,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-010,motherboard,Supermicro,X13DEI,baru,enterprise,23000000,LGA4677,DDR5_RDIMM,,,,,,16.0,4096.0,,EATX,2.0,10.0,2.0,0.0,6.0,1.0,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-011,motherboard,Supermicro,H13SSL-N,baru,enterprise,15500000,SP5,DDR5_RDIMM,,,,,,12.0,3072.0,,EATX,1.0,8.0,2.0,2.0,5.0,1.0,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+MB-012,motherboard,ASRock Rack,GENOAD8X-2T,baru,enterprise,17000000,SP5,DDR5_RDIMM,,,,,,8.0,2048.0,,ATX,1.0,4.0,2.0,4.0,6.0,10.0,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RAM-001,ram,Samsung,16GB DDR4-2400 RDIMM,bekas,enterprise,500000,,DDR4_RDIMM,,,,,,,,16.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RAM-002,ram,Samsung,32GB DDR4-2666 RDIMM,bekas,enterprise,1200000,,DDR4_RDIMM,,,,,,,,32.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RAM-003,ram,SK Hynix,64GB DDR4-2933 RDIMM,bekas,enterprise,2800000,,DDR4_RDIMM,,,,,,,,64.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RAM-004,ram,Kingston,16GB DDR5-4800 ECC UDIMM (KSM48E40BS8KM),baru,enterprise,3300000,,DDR5_UDIMM_ECC,,,,,,,,16.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RAM-005,ram,Kingston,32GB DDR5-5600 ECC UDIMM (KSM56E46BD8KM),baru,enterprise,6300000,,DDR5_UDIMM_ECC,,,,,,,,32.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RAM-006,ram,Micron,48GB DDR5-5600 ECC UDIMM,baru,enterprise,9600000,,DDR5_UDIMM_ECC,,,,,,,,48.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RAM-007,ram,Samsung,16GB DDR5-4800 RDIMM,baru,enterprise,3600000,,DDR5_RDIMM,,,,,,,,16.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RAM-008,ram,Micron,32GB DDR5-5600 RDIMM,baru,enterprise,6900000,,DDR5_RDIMM,,,,,,,,32.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RAM-009,ram,Samsung,64GB DDR5-5600 RDIMM,baru,enterprise,14200000,,DDR5_RDIMM,,,,,,,,64.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RAM-010,ram,SK Hynix,96GB DDR5-5600 RDIMM,baru,enterprise,22000000,,DDR5_RDIMM,,,,,,,,96.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-001,storage,Kingston,NV3 1TB M.2,baru,consumer,1400000,,,,,,,6.0,,,,,,,,,,,,SSD,NVMe,M.2,1000.0,False,consumer,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-002,storage,Samsung,PM893 480GB,baru,enterprise,1700000,,,,,,,3.0,,,,,,,,,,,,SSD,SATA,2.5,480.0,True,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-003,storage,Samsung,PM893 960GB,baru,enterprise,3000000,,,,,,,3.0,,,,,,,,,,,,SSD,SATA,2.5,960.0,True,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-004,storage,Kingston,DC600M 1.92TB,baru,enterprise,5700000,,,,,,,3.0,,,,,,,,,,,,SSD,SATA,2.5,1920.0,True,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-005,storage,Samsung,PM893 3.84TB,baru,enterprise,10800000,,,,,,,3.0,,,,,,,,,,,,SSD,SATA,2.5,3840.0,True,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-006,storage,Micron,7450 PRO 960GB M.2,baru,enterprise,3400000,,,,,,,8.0,,,,,,,,,,,,SSD,NVMe,M.2,960.0,True,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-007,storage,Micron,7450 PRO 1.92TB M.2,baru,enterprise,6300000,,,,,,,8.0,,,,,,,,,,,,SSD,NVMe,M.2,1920.0,True,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-008,storage,Samsung,PM9A3 1.92TB U.2,baru,enterprise,6700000,,,,,,,12.0,,,,,,,,,,,,SSD,NVMe,U.2,1920.0,True,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-009,storage,Samsung,PM9A3 3.84TB U.2,baru,enterprise,12300000,,,,,,,12.0,,,,,,,,,,,,SSD,NVMe,U.2,3840.0,True,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-010,storage,Samsung,PM9A3 7.68TB U.2,baru,enterprise,23500000,,,,,,,12.0,,,,,,,,,,,,SSD,NVMe,U.2,7680.0,True,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-011,storage,WD,Red Plus 4TB,baru,prosumer,1900000,,,,,,,5.0,,,,,,,,,,,,HDD,SATA,3.5,4000.0,False,nas,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-012,storage,WD,Red Pro 8TB,baru,prosumer,4300000,,,,,,,7.0,,,,,,,,,,,,HDD,SATA,3.5,8000.0,False,nas,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-013,storage,Seagate,IronWolf Pro 12TB,baru,prosumer,6200000,,,,,,,7.0,,,,,,,,,,,,HDD,SATA,3.5,12000.0,False,nas,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-014,storage,Seagate,Exos X16 16TB,baru,enterprise,7400000,,,,,,,9.0,,,,,,,,,,,,HDD,SATA,3.5,16000.0,False,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-015,storage,Toshiba,MG09 18TB,baru,enterprise,8100000,,,,,,,9.0,,,,,,,,,,,,HDD,SATA,3.5,18000.0,False,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-016,storage,Seagate,Exos X20 20TB,baru,enterprise,9300000,,,,,,,9.0,,,,,,,,,,,,HDD,SATA,3.5,20000.0,False,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-017,storage,Seagate,Exos X16 12TB SAS,baru,enterprise,6600000,,,,,,,9.0,,,,,,,,,,,,HDD,SAS,3.5,12000.0,False,enterprise,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-018,storage,WD,Purple 4TB,baru,prosumer,1800000,,,,,,,5.0,,,,,,,,,,,,HDD,SATA,3.5,4000.0,False,surveillance,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-019,storage,WD,Purple Pro 8TB,baru,prosumer,3900000,,,,,,,7.0,,,,,,,,,,,,HDD,SATA,3.5,8000.0,False,surveillance,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+STO-020,storage,WD,Purple Pro 14TB,baru,prosumer,6400000,,,,,,,7.0,,,,,,,,,,,,HDD,SATA,3.5,14000.0,False,surveillance,,,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+PSU-001,psu,FSP,HV Pro 550W,baru,consumer,800000,,,,,,,,,,,ATX,,,,,,,,,,,,,,550.0,80+ Bronze,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+PSU-002,psu,Seasonic,Focus GX-650,baru,prosumer,1600000,,,,,,,,,,,ATX,,,,,,,,,,,,,,650.0,80+ Gold,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+PSU-003,psu,Seasonic,Focus GX-850,baru,prosumer,2200000,,,,,,,,,,,ATX,,,,,,,,,,,,,,850.0,80+ Gold,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+PSU-004,psu,Corsair,RM1000e,baru,prosumer,2900000,,,,,,,,,,,ATX,,,,,,,,,,,,,,1000.0,80+ Gold,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+PSU-005,psu,Seasonic,Prime TX-1300,baru,prosumer,5200000,,,,,,,,,,,ATX,,,,,,,,,,,,,,1300.0,80+ Titanium,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+PSU-006,psu,Seasonic,Prime TX-1600,baru,prosumer,6400000,,,,,,,,,,,ATX,,,,,,,,,,,,,,1600.0,80+ Titanium,,,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-001,chassis,Cooler Master,Elite 301,baru,consumer,600000,,,,,,,,,,,mATX,,,,,,,,,,,,,,,,tower,0.0,2.0,2.0,0.0,False,160.0,full_height,300.0,1.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-002,chassis,Phanteks,Enthoo Pro 2,baru,prosumer,2600000,,,,,,,,,,,EATX|ATX|mATX,,,,,,,,,,,,,,,,tower,0.0,12.0,4.0,0.0,False,195.0,full_height,503.0,2.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-003,chassis,Fractal Design,Define 7 XL,baru,prosumer,3700000,,,,,,,,,,,EATX|ATX|mATX,,,,,,,,,,,,,,,,tower,0.0,18.0,5.0,0.0,False,185.0,full_height,524.0,2.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-004,chassis,Jonsbo,N5,baru,prosumer,3500000,,,,,,,,,,,ATX|mATX,,,,,,,,,,,,,,,,tower,0.0,12.0,4.0,0.0,False,130.0,full_height,335.0,1.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-005,chassis,SilverStone,CS382,baru,prosumer,3100000,,,,,,,,,,,mATX,,,,,,,,,,,,,,,,tower,0.0,8.0,1.0,0.0,False,146.0,full_height,280.0,1.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-006,chassis,Supermicro,CSE-813MF2TQC-505CB (1U),baru,enterprise,6600000,,,,,,,,,,,ATX|mATX,,,,,,,,,,,,,,,,rack,1.0,4.0,0.0,500.0,False,27.0,none,0.0,0.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-007,chassis,Supermicro,CSE-825TQC-R802LPB (2U),baru,enterprise,10500000,,,,,,,,,,,EATX|ATX|mATX,,,,,,,,,,,,,,,,rack,2.0,8.0,0.0,800.0,True,64.0,low_profile,168.0,2.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-008,chassis,Supermicro,CSE-826BE1C-R920LPB (2U),baru,enterprise,12500000,,,,,,,,,,,EATX|ATX|mATX,,,,,,,,,,,,,,,,rack,2.0,12.0,0.0,920.0,True,64.0,low_profile,168.0,2.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-009,chassis,Supermicro,CSE-846BE1C-R1K23B (4U),baru,enterprise,19000000,,,,,,,,,,,EATX|ATX|mATX,,,,,,,,,,,,,,,,rack,4.0,24.0,0.0,1200.0,True,120.0,full_height,280.0,2.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-010,chassis,Rosewill,RSV-L4500U (4U),baru,prosumer,2400000,,,,,,,,,,,ATX|mATX,,,,,,,,,,,,,,,,rack,4.0,15.0,0.0,0.0,False,160.0,full_height,330.0,2.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-011,chassis,Rosewill,RSV-L4412U (4U),baru,prosumer,4300000,,,,,,,,,,,EATX|ATX|mATX,,,,,,,,,,,,,,,,rack,4.0,12.0,0.0,0.0,False,160.0,full_height,330.0,2.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+CHS-012,chassis,Generic OEM,"4U GPU Server Chassis 4-GPU, PSU redundan 2000W",baru,enterprise,23000000,,,,,,,,,,,EATX|ATX,,,,,,,,,,,,,,,,rack,4.0,8.0,4.0,2000.0,True,160.0,full_height,320.0,4.0,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+COL-001,cooler,Deepcool,AK400,baru,consumer,450000,LGA1700|AM5|LGA2011-3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,155.0,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+COL-002,cooler,Thermalright,Peerless Assassin 120 SE,baru,consumer,600000,LGA1700|AM5|LGA2011-3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,157.0,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+COL-003,cooler,Noctua,NH-U12S DX-4677,baru,prosumer,2300000,LGA4677,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,158.0,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+COL-004,cooler,Noctua,NH-U14S TR5-SP6,baru,prosumer,2500000,SP5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,165.0,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+COL-005,cooler,Dynatron,Q5 1U (LGA1700),baru,enterprise,1200000,LGA1700,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,27.0,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+COL-006,cooler,Dynatron,A47 1U (AM5),baru,enterprise,1300000,AM5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,27.0,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+COL-007,cooler,Dynatron,R12 1U (LGA2011-3),baru,enterprise,900000,LGA2011-3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,27.0,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+COL-008,cooler,Supermicro,SNK-P0068PS 2U (LGA4677),baru,enterprise,1500000,LGA4677,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,64.0,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+COL-009,cooler,Dynatron,J2 2U (SP5),baru,enterprise,1600000,SP5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,64.0,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+COL-010,cooler,Dynatron,L18 2U aktif (LGA1700/AM5),baru,enterprise,1100000,LGA1700|AM5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,64.0,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+NIC-001,nic,Intel,I350-T4 (4x1GbE),bekas,enterprise,800000,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,4.0,RJ45,True,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+NIC-002,nic,Intel,X550-T2 (2x10GbE),baru,enterprise,3700000,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,2.0,RJ45,True,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+NIC-003,nic,Intel,X710-DA2 (2x10G SFP+),baru,enterprise,3300000,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,2.0,SFP+,True,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+NIC-004,nic,NVIDIA Mellanox,ConnectX-4 Lx (2x25G),bekas,enterprise,1700000,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,25.0,2.0,SFP28,True,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+NIC-005,nic,Broadcom,P225P (2x25G SFP28),baru,enterprise,5600000,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,25.0,2.0,SFP28,True,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+NIC-006,nic,NVIDIA Mellanox,ConnectX-6 Dx (2x100G),baru,enterprise,14500000,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100.0,2.0,QSFP56,True,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+HBA-001,hba_raid,Broadcom/LSI,9300-8i (IT mode),bekas,enterprise,900000,,,,,,,15.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,True,8.0,False,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+HBA-002,hba_raid,Broadcom/LSI,9300-16i (IT mode),bekas,enterprise,1900000,,,,,,,15.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,True,16.0,False,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+HBA-003,hba_raid,Broadcom,HBA 9500-8i,baru,enterprise,6600000,,,,,,,15.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,True,8.0,False,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+HBA-004,hba_raid,Broadcom,MegaRAID 9560-8i,baru,enterprise,11200000,,,,,,,15.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,True,8.0,True,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+GPU-001,gpu,NVIDIA,Tesla T4 16GB,bekas,enterprise,11500000,,,,,,,70.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,True,,,16.0,168.0,1.0,passive,,,,estimasi_pasar_ID_des2026,2026-12-08
+GPU-002,gpu,NVIDIA,RTX 4000 SFF Ada 20GB,baru,enterprise,22500000,,,,,,,70.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,True,,,20.0,168.0,2.0,active,,,,estimasi_pasar_ID_des2026,2026-12-08
+GPU-003,gpu,NVIDIA,L4 24GB,baru,enterprise,46000000,,,,,,,72.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,True,,,24.0,168.0,1.0,passive,,,,estimasi_pasar_ID_des2026,2026-12-08
+GPU-004,gpu,NVIDIA,RTX 5060 Ti 16GB,baru,consumer,8700000,,,,,,,180.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,False,,,16.0,250.0,2.0,active,,,,estimasi_pasar_ID_des2026,2026-12-08
+GPU-005,gpu,NVIDIA,RTX A4000 16GB,baru,prosumer,17500000,,,,,,,140.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,False,,,16.0,241.0,1.0,active,,,,estimasi_pasar_ID_des2026,2026-12-08
+GPU-006,gpu,NVIDIA,RTX 5090 32GB,baru,consumer,56000000,,,,,,,575.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,False,,,32.0,304.0,2.0,active,,,,estimasi_pasar_ID_des2026,2026-12-08
+GPU-007,gpu,NVIDIA,L40S 48GB,baru,enterprise,142000000,,,,,,,350.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,False,,,48.0,267.0,2.0,passive,,,,estimasi_pasar_ID_des2026,2026-12-08
+GPU-008,gpu,NVIDIA,RTX PRO 6000 Blackwell 96GB,baru,prosumer,148000000,,,,,,,600.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,False,,,96.0,267.0,2.0,active,,,,estimasi_pasar_ID_des2026,2026-12-08
+UPS-001,ups,APC,Back-UPS BX1200MI-MS,baru,consumer,2300000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1200.0,650.0,False,estimasi_pasar_ID_des2026,2026-12-08
+UPS-002,ups,APC,Smart-UPS SMT1500IC,baru,prosumer,9800000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1500.0,1000.0,False,estimasi_pasar_ID_des2026,2026-12-08
+UPS-003,ups,APC,Smart-UPS SMT1500RMI2UC,baru,enterprise,13500000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1500.0,1000.0,True,estimasi_pasar_ID_des2026,2026-12-08
+UPS-004,ups,APC,Smart-UPS SMT3000IC,baru,prosumer,18500000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3000.0,2700.0,False,estimasi_pasar_ID_des2026,2026-12-08
+UPS-005,ups,APC,Smart-UPS SRT3000RMXLI,baru,enterprise,32000000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3000.0,2700.0,True,estimasi_pasar_ID_des2026,2026-12-08
+RCK-001,rack_cabinet,Indorack,Wallmount 9U (dalam 500mm),baru,prosumer,1700000,,,,,,,,,,,,,,,,,,,,,,,,,,,,9.0,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RCK-002,rack_cabinet,Indorack,Standing 20U (dalam 900mm),baru,prosumer,4800000,,,,,,,,,,,,,,,,,,,,,,,,,,,,20.0,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08
+RCK-003,rack_cabinet,Indorack,Standing 42U (dalam 1000mm),baru,prosumer,9500000,,,,,,,,,,,,,,,,,,,,,,,,,,,,42.0,,,,,,,,,,,,,,,,,,,,,,,estimasi_pasar_ID_des2026,2026-12-08

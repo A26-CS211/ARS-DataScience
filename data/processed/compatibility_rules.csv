@@ -1,0 +1,22 @@
+rule_id,jenis,kategori,deskripsi
+R01,wajib,cpu-motherboard,Socket CPU harus sama dengan socket motherboard.
+R02,wajib,cpu-motherboard,Jumlah CPU tidak boleh melebihi jumlah socket motherboard; CPU ganda harus model yang sama.
+R03,wajib,ram-motherboard,Tipe RAM (DDR4 RDIMM / DDR5 ECC UDIMM / DDR5 RDIMM) harus sama dengan yang didukung motherboard.
+R04,wajib,ram-motherboard,"Jumlah keping RAM <= slot aktif dan total kapasitas <= kapasitas maksimum (pada board 2 socket dengan 1 CPU, slot & kapasitas dihitung separuh)."
+R05,wajib,ram,Gunakan satu jenis modul RAM (kapasitas & tipe sama) dalam satu server.
+R06,wajib,motherboard-chassis,Form factor motherboard (mATX/ATX/EATX) harus didukung chassis.
+R07,wajib,cooler,"Cooler harus mendukung socket CPU, jumlahnya sama dengan jumlah CPU, dan tingginya <= batas tinggi cooler chassis."
+R08,wajib,storage-chassis,"Jumlah drive 3.5"" <= bay 3.5""; drive 2.5"" <= bay 2.5"" + bay 3.5"" yang tersisa."
+R09,wajib,storage-motherboard,Jumlah SSD M.2 <= slot M.2 motherboard; SSD U.2 <= port U.2 motherboard.
+R10,wajib,storage-controller,Drive SATA melebihi port SATA motherboard dan semua drive SAS harus ditangani kartu HBA/RAID dengan port cukup.
+R11,wajib,pcie,Total slot PCIe terpakai (lebar GPU + NIC + HBA) <= slot PCIe motherboard; chassis 1U maksimal 1 kartu tambahan.
+R12,wajib,gpu-chassis,"GPU harus didukung chassis: tidak ada GPU di chassis tanpa dukungan GPU, chassis low-profile hanya GPU low-profile, panjang & jumlah GPU dalam batas."
+R13,wajib,gpu-chassis,"GPU pasif (Tesla T4, L4, L40S) hanya di chassis rack dengan aliran udara server."
+R14,wajib,psu,Chassis dengan PSU bawaan tidak memakai PSU terpisah; chassis tanpa PSU wajib 1 PSU ATX. Daya PSU >= 125% beban perkiraan.
+R15,wajib,ups,"Jika UPS disertakan, daya UPS (watt) >= 110% beban perkiraan."
+R16,wajib,rack,"Kabinet rak hanya untuk chassis rack, dan kapasitas U kabinet cukup untuk server + UPS rack."
+R17,wajib,kelengkapan,"Konfigurasi minimal berisi CPU, motherboard, RAM, chassis, cooler, dan >= 1 storage."
+S01,saran,keandalan,"Untuk operasional 24x7: PSU redundan, drive OS mirror (RAID1), dan SSD kelas enterprise (dengan PLP)."
+S02,saran,keandalan,"Data penting disimpan di RAID (RAID1/5/6/10), bukan satu drive."
+S03,saran,kondisi,Part bekas hanya direkomendasikan jika client mengizinkan.
+S04,saran,storage,CCTV/NVR memakai HDD kelas surveillance; database & VM memakai SSD.

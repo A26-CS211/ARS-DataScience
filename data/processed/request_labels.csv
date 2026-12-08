@@ -1,0 +1,1201 @@
+request_id,split,use_case,sector,style,num_users,visitors_per_day,vm_count,cameras,retention_days,model_params_b,ai_task,players,devs,storage_tb,budget_idr,budget_is_range,uptime,form_pref,has_rack,noise_sensitive,allow_used
+REQ-00001,train,file_server,perusahaan kontraktor,singkat,12.0,,,,,,,,,6.0,55000000.0,False,standar,,,False,False
+REQ-00002,train,game_server,sekolah (ekskul),santai,,,,,,,,80.0,,,70000000.0,False,24x7,rack,True,False,False
+REQ-00003,train,file_server,kantor notaris,santai,300.0,,,,,,,,,60.0,75000000.0,False,standar,,False,False,False
+REQ-00004,train,database_erp,minimarket berjaringan,santai,10.0,,,,,,,,,2.0,55000000.0,False,24x7,tower,False,True,False
+REQ-00005,test,cctv_nvr,perumahan cluster,formal,,,,64.0,30.0,,,,,,185000000.0,False,24x7,,False,False,False
+REQ-00006,train,file_server,perusahaan kontraktor,santai,300.0,,,,,,,,,16.0,,False,standar,,True,False,False
+REQ-00007,test,virtualization,ISP lokal,santai,,,30.0,,,,,,,,330000000.0,False,24x7,rack,True,False,False
+REQ-00008,train,ad_email,kantor pemerintah daerah,santai,150.0,,,,,,,,,,105000000.0,True,24x7,,False,False,False
+REQ-00009,train,virtualization,kantor pemerintah daerah,santai,,,20.0,,,,,,,,,False,24x7,,False,False,False
+REQ-00010,train,cctv_nvr,hotel,singkat,,,,32.0,14.0,,,,,,,False,24x7,rack,True,False,False
+REQ-00011,train,ai_ml,software house,santai,,,,,,32.0,inferensi,,,,240000000.0,False,24x7,,,False,False
+REQ-00012,train,virtualization,bank perkreditan rakyat,singkat,,,8.0,,,,,,,,95000000.0,False,24x7,tower,,False,False
+REQ-00013,train,virtualization,kantor pemerintah daerah,singkat,,,5.0,,,,,,,,90000000.0,True,standar,tower,,True,False
+REQ-00014,test,virtualization,software house,formal,,,12.0,,,,,,,,120000000.0,True,24x7,tower,,False,False
+REQ-00015,train,ad_email,kantor hukum,santai,30.0,,,,,,,,,,55000000.0,False,24x7,,True,False,False
+REQ-00016,train,cctv_nvr,perumahan cluster,formal,,,,24.0,60.0,,,,,,70000000.0,False,24x7,,,False,True
+REQ-00017,train,ai_ml,studio animasi,santai,,,,,,7.0,inferensi,,,,105000000.0,True,24x7,,True,False,False
+REQ-00018,train,virtualization,kantor pemerintah daerah,santai,,,20.0,,,,,,,,50000000.0,True,standar,,False,False,True
+REQ-00019,train,ad_email,sekolah,singkat,5.0,,,,,,,,,,50000000.0,False,24x7,,False,False,False
+REQ-00020,val,virtualization,kantor pemerintah daerah,santai,,,5.0,,,,,,,,85000000.0,False,24x7,,False,False,False
+REQ-00021,train,cctv_nvr,pabrik,santai,,,,8.0,14.0,,,,,,65000000.0,False,24x7,,True,False,False
+REQ-00022,train,file_server,UMKM percetakan,santai,25.0,,,,,,,,,20.0,85000000.0,False,standar,tower,,False,False
+REQ-00023,train,virtualization,kampus,formal,,,5.0,,,,,,,,40000000.0,True,24x7,tower,False,True,False
+REQ-00024,train,database_erp,klinik,santai,150.0,,,,,,,,,2.0,,False,24x7,tower,False,True,False
+REQ-00025,train,game_server,komunitas game,santai,,,,,,,,20.0,,,50000000.0,False,24x7,,True,False,False
+REQ-00026,test,virtualization,bank perkreditan rakyat,formal,,,3.0,,,,,,,,40000000.0,False,24x7,,True,False,False
+REQ-00027,train,virtualization,software house,santai,,,8.0,,,,,,,,45000000.0,False,24x7,,,False,False
+REQ-00028,train,ai_ml,startup AI,santai,,,,,,7.0,fine_tuning,,,,75000000.0,False,24x7,,,False,False
+REQ-00029,train,ai_ml,perusahaan fintech,formal,,,,,,70.0,fine_tuning,,,,,False,standar,tower,False,True,False
+REQ-00030,train,ad_email,sekolah,formal,5.0,,,,,,,,,,35000000.0,False,24x7,,True,False,True
+REQ-00031,val,ai_ml,lab riset,formal,,,,,,32.0,inferensi,,,,145000000.0,False,standar,,,False,False
+REQ-00032,test,virtualization,bank perkreditan rakyat,singkat,,,40.0,,,,,,,,290000000.0,False,24x7,,False,False,False
+REQ-00033,train,game_server,komunitas game,santai,,,,,,,,50.0,,,45000000.0,False,standar,,True,False,False
+REQ-00034,test,cctv_nvr,pabrik,formal,,,,32.0,30.0,,,,,,140000000.0,False,24x7,,True,False,False
+REQ-00035,train,file_server,kantor notaris,formal,12.0,,,,,,,,,2.0,50000000.0,False,24x7,,False,False,False
+REQ-00036,train,database_erp,distributor sembako,formal,100.0,,,,,,,,,4.0,155000000.0,False,24x7,tower,False,True,False
+REQ-00037,train,cctv_nvr,mall kecil,santai,,,,32.0,30.0,,,,,,75000000.0,False,24x7,rack,True,False,False
+REQ-00038,train,database_erp,klinik,formal,10.0,,,,,,,,,1.0,75000000.0,False,24x7,,,False,False
+REQ-00039,train,ai_ml,studio animasi,formal,,,,,,7.0,inferensi,,,,85000000.0,False,24x7,rack,True,False,False
+REQ-00040,train,backup_server,software house,santai,,,,,,,,,,50.0,125000000.0,True,standar,,True,False,False
+REQ-00041,train,backup_server,rumah sakit,santai,,,,,,,,,,100.0,120000000.0,False,standar,,False,False,False
+REQ-00042,train,ai_ml,kampus,santai,,,,,,7.0,fine_tuning,,,,100000000.0,False,standar,,,False,False
+REQ-00043,test,file_server,studio desain,santai,40.0,,,,,,,,,4.0,50000000.0,False,standar,,True,False,False
+REQ-00044,val,ad_email,kantor hukum,formal,8.0,,,,,,,,,,35000000.0,False,standar,,False,False,False
+REQ-00045,train,backup_server,kampus,formal,,,,,,,,,,12.0,,False,standar,tower,False,True,False
+REQ-00046,train,game_server,warnet esports,singkat,,,,,,,,30.0,,,40000000.0,False,standar,,False,False,False
+REQ-00047,test,file_server,perusahaan kontraktor,santai,150.0,,,,,,,,,10.0,75000000.0,False,standar,,,False,False
+REQ-00048,train,virtualization,kampus,formal,,,5.0,,,,,,,,40000000.0,False,24x7,,,False,False
+REQ-00049,train,file_server,studio desain,formal,50.0,,,,,,,,,6.0,45000000.0,False,standar,tower,,True,False
+REQ-00050,train,file_server,UMKM percetakan,santai,100.0,,,,,,,,,8.0,,False,standar,,,False,True
+REQ-00051,train,virtualization,perusahaan logistik,santai,,,15.0,,,,,,,,135000000.0,False,standar,tower,False,False,False
+REQ-00052,train,game_server,kreator konten,santai,,,,,,,,20.0,,,60000000.0,False,24x7,,False,False,False
+REQ-00053,test,cctv_nvr,sekolah,formal,,,,16.0,14.0,,,,,,60000000.0,False,24x7,,True,False,False
+REQ-00054,train,game_server,sekolah (ekskul),santai,,,,,,,,80.0,,,85000000.0,False,24x7,,True,False,False
+REQ-00055,train,file_server,studio desain,formal,12.0,,,,,,,,,10.0,,False,standar,,,False,False
+REQ-00056,test,database_erp,distributor sembako,santai,12.0,,,,,,,,,2.0,,False,24x7,tower,False,True,False
+REQ-00057,train,cctv_nvr,perumahan cluster,formal,,,,100.0,60.0,,,,,,160000000.0,False,standar,,,False,False
+REQ-00058,train,backup_server,rumah sakit,santai,,,,,,,,,,4.0,26000000.0,False,standar,tower,,False,False
+REQ-00059,train,database_erp,minimarket berjaringan,santai,300.0,,,,,,,,,4.0,350000000.0,False,24x7,rack,True,False,True
+REQ-00060,test,ad_email,sekolah,formal,25.0,,,,,,,,,,40000000.0,False,standar,,False,False,False
+REQ-00061,val,backup_server,perusahaan logistik,singkat,,,,,,,,,,12.0,85000000.0,False,standar,,True,False,False
+REQ-00062,test,backup_server,rumah sakit,formal,,,,,,,,,,80.0,210000000.0,False,standar,tower,,True,False
+REQ-00063,test,database_erp,distributor sembako,santai,30.0,,,,,,,,,4.0,,False,24x7,,False,False,False
+REQ-00064,train,ad_email,sekolah,formal,300.0,,,,,,,,,,100000000.0,False,24x7,,False,False,False
+REQ-00065,train,database_erp,koperasi simpan pinjam,santai,100.0,,,,,,,,,2.0,70000000.0,False,24x7,,True,False,True
+REQ-00066,test,cctv_nvr,SPBU,santai,,,,48.0,30.0,,,,,,110000000.0,True,standar,,,False,False
+REQ-00067,train,virtualization,bank perkreditan rakyat,formal,,,5.0,,,,,,,,90000000.0,False,24x7,,,False,False
+REQ-00068,train,di_luar_cakupan,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00069,train,di_luar_cakupan,perorangan,santai,,,,,,,,,,,20000000.0,False,standar,,,False,False
+REQ-00070,test,database_erp,hotel,santai,25.0,,,,,,,,,2.0,,False,standar,tower,,False,False
+REQ-00071,train,database_erp,minimarket berjaringan,formal,25.0,,,,,,,,,1.0,65000000.0,False,24x7,tower,,True,False
+REQ-00072,train,game_server,komunitas game,santai,,,,,,,,10.0,,,50000000.0,False,24x7,,True,False,True
+REQ-00073,train,di_luar_cakupan,perorangan,formal,,,,,,,,,,,20000000.0,False,standar,,,False,False
+REQ-00074,train,backup_server,perusahaan logistik,santai,,,,,,,,,,12.0,45000000.0,True,standar,,,False,False
+REQ-00075,train,virtualization,ISP lokal,formal,,,40.0,,,,,,,,240000000.0,True,standar,,True,False,False
+REQ-00076,train,file_server,kantor notaris,formal,75.0,,,,,,,,,40.0,70000000.0,False,standar,,,False,True
+REQ-00077,val,virtualization,software house,formal,,,12.0,,,,,,,,85000000.0,False,24x7,,,False,False
+REQ-00078,val,database_erp,koperasi simpan pinjam,singkat,150.0,,,,,,,,,4.0,160000000.0,False,24x7,,False,False,False
+REQ-00079,train,dev_ci,agensi digital,formal,,,,,,,,,5.0,,40000000.0,False,standar,rack,True,False,False
+REQ-00080,train,ai_ml,kampus,formal,,,,,,8.0,inferensi,,,,,False,24x7,tower,,True,False
+REQ-00081,test,ai_ml,studio animasi,santai,,,,,,14.0,fine_tuning,,,,145000000.0,False,standar,,False,False,False
+REQ-00082,train,perlu_klarifikasi,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00083,train,web_hosting,sekolah,santai,,500.0,,,,,,,,2.0,50000000.0,False,standar,,False,False,False
+REQ-00084,train,database_erp,hotel,santai,12.0,,,,,,,,,2.0,80000000.0,True,24x7,rack,True,False,False
+REQ-00085,test,virtualization,software house,formal,,,40.0,,,,,,,,220000000.0,False,standar,,,False,False
+REQ-00086,train,database_erp,pabrik garmen,formal,10.0,,,,,,,,,1.0,45000000.0,False,24x7,,True,False,False
+REQ-00087,train,file_server,perusahaan kontraktor,santai,60.0,,,,,,,,,4.0,,False,standar,,False,False,False
+REQ-00088,test,database_erp,koperasi simpan pinjam,singkat,60.0,,,,,,,,,4.0,125000000.0,False,24x7,rack,True,False,False
+REQ-00089,train,file_server,sekolah,santai,300.0,,,,,,,,,30.0,,False,24x7,tower,,True,False
+REQ-00090,train,file_server,kantor konsultan pajak,singkat,60.0,,,,,,,,,8.0,35000000.0,False,standar,,,False,False
+REQ-00091,train,backup_server,kampus,formal,,,,,,,,,,50.0,115000000.0,False,standar,,,False,False
+REQ-00092,train,game_server,sekolah (ekskul),formal,,,,,,,,10.0,,,80000000.0,True,24x7,,True,False,False
+REQ-00093,train,web_hosting,sekolah,formal,,2000.0,,,,,,,,0.5,70000000.0,False,24x7,,,False,False
+REQ-00094,train,virtualization,software house,formal,,,15.0,,,,,,,,210000000.0,False,standar,,False,False,False
+REQ-00095,val,di_luar_cakupan,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00096,val,backup_server,perusahaan logistik,formal,,,,,,,,,,4.0,85000000.0,False,24x7,,,False,False
+REQ-00097,train,cctv_nvr,gudang,santai,,,,48.0,14.0,,,,,,130000000.0,False,24x7,,True,False,False
+REQ-00098,val,virtualization,kampus,formal,,,12.0,,,,,,,,195000000.0,False,24x7,,True,False,False
+REQ-00099,train,web_hosting,travel umroh,formal,,20000.0,,,,,,,,1.0,50000000.0,False,24x7,tower,,True,False
+REQ-00100,val,cctv_nvr,gudang,singkat,,,,48.0,14.0,,,,,,135000000.0,False,24x7,,False,False,False
+REQ-00101,train,virtualization,software house,formal,,,12.0,,,,,,,,,False,24x7,,,False,False
+REQ-00102,train,dev_ci,software house,santai,,,,,,,,,15.0,,,False,24x7,rack,True,False,False
+REQ-00103,train,dev_ci,startup,formal,,,,,,,,,15.0,,,False,24x7,,True,False,False
+REQ-00104,train,virtualization,software house,formal,,,15.0,,,,,,,,100000000.0,False,standar,,True,False,False
+REQ-00105,train,virtualization,software house,formal,,,30.0,,,,,,,,160000000.0,False,24x7,,True,False,True
+REQ-00106,train,ai_ml,kampus,formal,,,,,,7.0,inferensi,,,,120000000.0,True,24x7,,True,False,False
+REQ-00107,train,ad_email,sekolah,formal,200.0,,,,,,,,,,80000000.0,True,standar,,,False,False
+REQ-00108,train,web_hosting,sekolah,santai,,1000.0,,,,,,,,2.0,115000000.0,False,24x7,,True,False,False
+REQ-00109,test,di_luar_cakupan,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00110,train,cctv_nvr,gudang,santai,,,,16.0,60.0,,,,,,90000000.0,False,24x7,,False,False,False
+REQ-00111,train,dev_ci,agensi digital,santai,,,,,,,,,8.0,,40000000.0,False,standar,,False,False,False
+REQ-00112,val,ad_email,sekolah,formal,150.0,,,,,,,,,,50000000.0,True,standar,,True,False,False
+REQ-00113,train,cctv_nvr,mall kecil,formal,,,,8.0,30.0,,,,,,,False,24x7,,,False,False
+REQ-00114,train,ad_email,kantor hukum,formal,75.0,,,,,,,,,,85000000.0,False,standar,,False,False,False
+REQ-00115,train,database_erp,koperasi simpan pinjam,singkat,75.0,,,,,,,,,1.0,50000000.0,False,24x7,,False,False,True
+REQ-00116,val,web_hosting,media berita lokal,santai,,50000.0,,,,,,,,1.0,125000000.0,False,standar,,True,False,False
+REQ-00117,train,virtualization,software house,formal,,,12.0,,,,,,,,155000000.0,False,24x7,,,False,False
+REQ-00118,train,database_erp,klinik,formal,5.0,,,,,,,,,0.5,35000000.0,False,standar,,,False,False
+REQ-00119,val,ai_ml,kampus,singkat,,,,,,70.0,fine_tuning,,,,370000000.0,False,standar,rack,True,False,False
+REQ-00120,train,virtualization,software house,singkat,,,20.0,,,,,,,,210000000.0,False,standar,tower,False,True,False
+REQ-00121,val,database_erp,pabrik garmen,formal,8.0,,,,,,,,,4.0,55000000.0,True,24x7,,,False,False
+REQ-00122,train,file_server,kantor akuntan,santai,30.0,,,,,,,,,16.0,60000000.0,False,24x7,tower,,True,False
+REQ-00123,test,web_hosting,agensi digital,santai,,5000.0,,,,,,,,1.0,50000000.0,False,standar,,True,False,True
+REQ-00124,test,cctv_nvr,perumahan cluster,formal,,,,100.0,30.0,,,,,,230000000.0,False,24x7,,,False,False
+REQ-00125,train,ai_ml,lab riset,santai,,,,,,14.0,inferensi,,,,85000000.0,True,standar,,True,False,False
+REQ-00126,train,ai_ml,kampus,formal,,,,,,70.0,inferensi,,,,135000000.0,True,standar,,True,False,True
+REQ-00127,train,backup_server,kampus,formal,,,,,,,,,,50.0,105000000.0,False,standar,tower,,False,False
+REQ-00128,test,ai_ml,perusahaan fintech,formal,,,,,,7.0,fine_tuning,,,,100000000.0,True,standar,,,False,False
+REQ-00129,train,database_erp,pabrik garmen,santai,100.0,,,,,,,,,2.0,,False,standar,tower,,False,True
+REQ-00130,val,file_server,kantor akuntan,formal,8.0,,,,,,,,,2.0,30000000.0,False,standar,,False,False,False
+REQ-00131,train,web_hosting,media berita lokal,formal,,1000.0,,,,,,,,0.5,105000000.0,False,24x7,,,False,False
+REQ-00132,train,file_server,perusahaan kontraktor,santai,8.0,,,,,,,,,8.0,60000000.0,False,24x7,,,False,True
+REQ-00133,train,file_server,UMKM percetakan,formal,100.0,,,,,,,,,1.0,85000000.0,False,24x7,tower,,True,False
+REQ-00134,train,web_hosting,sekolah,santai,,100000.0,,,,,,,,0.5,,False,standar,tower,False,False,False
+REQ-00135,val,backup_server,software house,santai,,,,,,,,,,8.0,30000000.0,False,standar,,,False,False
+REQ-00136,test,game_server,kreator konten,santai,,,,,,,,10.0,,,27000000.0,False,standar,,False,False,False
+REQ-00137,train,backup_server,rumah sakit,formal,,,,,,,,,,30.0,,False,24x7,,True,False,True
+REQ-00138,val,database_erp,pabrik garmen,singkat,5.0,,,,,,,,,2.0,55000000.0,False,24x7,,True,False,False
+REQ-00139,val,web_hosting,sekolah,santai,,1000.0,,,,,,,,2.0,65000000.0,False,24x7,,True,False,False
+REQ-00140,val,ad_email,perusahaan asuransi,formal,40.0,,,,,,,,,,65000000.0,False,standar,,False,False,False
+REQ-00141,train,cctv_nvr,perumahan cluster,santai,,,,64.0,14.0,,,,,,130000000.0,False,24x7,,True,False,False
+REQ-00142,train,perlu_klarifikasi,UMKM,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00143,val,cctv_nvr,sekolah,santai,,,,8.0,30.0,,,,,,35000000.0,False,24x7,,False,False,False
+REQ-00144,train,backup_server,perusahaan logistik,formal,,,,,,,,,,80.0,210000000.0,False,24x7,,False,False,False
+REQ-00145,train,ad_email,kantor pemerintah daerah,formal,150.0,,,,,,,,,,,False,24x7,rack,True,False,False
+REQ-00146,test,file_server,studio desain,formal,60.0,,,,,,,,,2.0,65000000.0,False,standar,,,False,False
+REQ-00147,train,ai_ml,startup AI,formal,,,,,,70.0,fine_tuning,,,,,False,standar,,False,False,False
+REQ-00148,train,database_erp,koperasi simpan pinjam,singkat,75.0,,,,,,,,,4.0,,False,24x7,,,False,False
+REQ-00149,train,virtualization,bank perkreditan rakyat,formal,,,30.0,,,,,,,,,False,24x7,,True,False,False
+REQ-00150,val,cctv_nvr,SPBU,singkat,,,,8.0,30.0,,,,,,50000000.0,False,24x7,,False,False,False
+REQ-00151,train,dev_ci,software house,formal,,,,,,,,,20.0,,100000000.0,True,standar,,False,False,False
+REQ-00152,train,file_server,kantor konsultan pajak,santai,50.0,,,,,,,,,4.0,29000000.0,False,standar,,False,False,False
+REQ-00153,train,file_server,sekolah,santai,25.0,,,,,,,,,40.0,70000000.0,False,standar,,,False,False
+REQ-00154,train,database_erp,minimarket berjaringan,formal,60.0,,,,,,,,,0.5,60000000.0,False,standar,,,False,False
+REQ-00155,train,game_server,kreator konten,santai,,,,,,,,50.0,,,50000000.0,False,standar,rack,True,False,False
+REQ-00156,train,ad_email,sekolah,santai,8.0,,,,,,,,,,55000000.0,False,24x7,,,False,True
+REQ-00157,test,database_erp,koperasi simpan pinjam,santai,60.0,,,,,,,,,4.0,155000000.0,False,24x7,,,False,False
+REQ-00158,train,file_server,studio desain,santai,60.0,,,,,,,,,6.0,80000000.0,True,standar,tower,,False,False
+REQ-00159,train,dev_ci,agensi digital,formal,,,,,,,,,15.0,,155000000.0,False,standar,tower,,False,False
+REQ-00160,train,web_hosting,toko online,formal,,1000.0,,,,,,,,2.0,85000000.0,True,24x7,,,False,True
+REQ-00161,train,file_server,kantor notaris,singkat,8.0,,,,,,,,,60.0,70000000.0,False,standar,rack,True,False,True
+REQ-00162,train,file_server,kantor notaris,formal,8.0,,,,,,,,,6.0,30000000.0,False,standar,,,False,True
+REQ-00163,train,virtualization,kampus,formal,,,20.0,,,,,,,,40000000.0,False,standar,,False,False,True
+REQ-00164,train,database_erp,minimarket berjaringan,formal,10.0,,,,,,,,,0.5,45000000.0,False,24x7,rack,True,False,True
+REQ-00165,val,file_server,perusahaan kontraktor,formal,8.0,,,,,,,,,1.0,70000000.0,False,standar,rack,True,False,False
+REQ-00166,val,web_hosting,agensi digital,formal,,100000.0,,,,,,,,0.5,140000000.0,True,standar,,False,False,False
+REQ-00167,train,web_hosting,toko online,formal,,2000.0,,,,,,,,1.0,35000000.0,False,24x7,tower,False,True,False
+REQ-00168,test,game_server,sekolah (ekskul),formal,,,,,,,,30.0,,,45000000.0,False,standar,,,False,False
+REQ-00169,train,ai_ml,perusahaan fintech,formal,,,,,,8.0,inferensi,,,,,False,24x7,,True,False,False
+REQ-00170,train,virtualization,software house,formal,,,4.0,,,,,,,,95000000.0,False,24x7,,,False,False
+REQ-00171,train,perlu_klarifikasi,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00172,val,ad_email,sekolah,formal,60.0,,,,,,,,,,65000000.0,False,24x7,,False,False,True
+REQ-00173,train,virtualization,ISP lokal,formal,,,10.0,,,,,,,,45000000.0,False,24x7,,True,False,True
+REQ-00174,train,web_hosting,agensi digital,singkat,,2000.0,,,,,,,,1.0,55000000.0,False,24x7,,,False,False
+REQ-00175,train,virtualization,kampus,santai,,,40.0,,,,,,,,420000000.0,False,standar,,,False,False
+REQ-00176,train,dev_ci,tim IT internal bank,formal,,,,,,,,,5.0,,,False,24x7,,True,False,False
+REQ-00177,train,dev_ci,software house,santai,,,,,,,,,20.0,,75000000.0,True,standar,,,False,False
+REQ-00178,test,ai_ml,perusahaan fintech,singkat,,,,,,70.0,inferensi,,,,150000000.0,False,standar,,True,False,False
+REQ-00179,train,virtualization,software house,formal,,,40.0,,,,,,,,260000000.0,False,24x7,,,False,False
+REQ-00180,train,cctv_nvr,gudang,singkat,,,,32.0,14.0,,,,,,30000000.0,False,standar,tower,False,False,True
+REQ-00181,train,ad_email,pabrik,santai,20.0,,,,,,,,,,16000000.0,False,24x7,tower,False,True,True
+REQ-00182,val,backup_server,kantor akuntan,santai,,,,,,,,,,80.0,115000000.0,False,standar,tower,False,True,False
+REQ-00183,train,database_erp,klinik,singkat,8.0,,,,,,,,,0.5,35000000.0,False,24x7,tower,,True,False
+REQ-00184,test,game_server,sekolah (ekskul),formal,,,,,,,,100.0,,,100000000.0,False,24x7,,True,False,False
+REQ-00185,val,virtualization,bank perkreditan rakyat,formal,,,8.0,,,,,,,,55000000.0,False,24x7,tower,,False,False
+REQ-00186,train,ai_ml,perusahaan fintech,santai,,,,,,70.0,inferensi,,,,190000000.0,True,24x7,rack,True,False,True
+REQ-00187,train,backup_server,perusahaan logistik,formal,,,,,,,,,,50.0,60000000.0,False,24x7,,True,False,True
+REQ-00188,train,di_luar_cakupan,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00189,train,ad_email,kantor hukum,santai,12.0,,,,,,,,,,45000000.0,True,standar,,,False,False
+REQ-00190,train,file_server,kantor konsultan pajak,singkat,100.0,,,,,,,,,60.0,120000000.0,False,24x7,,True,False,False
+REQ-00191,val,dev_ci,startup,formal,,,,,,,,,5.0,,50000000.0,False,standar,,,False,False
+REQ-00192,train,game_server,sekolah (ekskul),santai,,,,,,,,10.0,,,55000000.0,True,24x7,,True,False,False
+REQ-00193,test,ad_email,kantor hukum,santai,50.0,,,,,,,,,,,False,standar,,True,False,False
+REQ-00194,train,ad_email,kantor pemerintah daerah,santai,20.0,,,,,,,,,,50000000.0,False,standar,,,False,False
+REQ-00195,val,ai_ml,software house,formal,,,,,,14.0,fine_tuning,,,,,False,standar,,False,False,False
+REQ-00196,val,cctv_nvr,perumahan cluster,formal,,,,48.0,60.0,,,,,,210000000.0,False,24x7,tower,False,True,False
+REQ-00197,train,cctv_nvr,gudang,formal,,,,32.0,14.0,,,,,,65000000.0,False,24x7,tower,,True,False
+REQ-00198,train,ai_ml,lab riset,formal,,,,,,32.0,fine_tuning,,,,85000000.0,False,standar,,,False,True
+REQ-00199,train,database_erp,distributor sembako,santai,15.0,,,,,,,,,4.0,105000000.0,True,24x7,tower,,False,False
+REQ-00200,train,dev_ci,tim IT internal bank,formal,,,,,,,,,20.0,,120000000.0,False,standar,,True,False,False
+REQ-00201,train,cctv_nvr,gudang,santai,,,,16.0,14.0,,,,,,50000000.0,True,24x7,,,False,False
+REQ-00202,train,cctv_nvr,SPBU,santai,,,,8.0,7.0,,,,,,85000000.0,False,24x7,,,False,False
+REQ-00203,train,file_server,kantor konsultan pajak,santai,15.0,,,,,,,,,4.0,29000000.0,False,standar,tower,,True,False
+REQ-00204,train,database_erp,koperasi simpan pinjam,formal,40.0,,,,,,,,,2.0,40000000.0,True,24x7,tower,False,False,False
+REQ-00205,train,game_server,kreator konten,singkat,,,,,,,,20.0,,,45000000.0,False,24x7,,False,False,False
+REQ-00206,val,web_hosting,media berita lokal,santai,,1000.0,,,,,,,,1.0,65000000.0,False,standar,,,False,False
+REQ-00207,train,cctv_nvr,hotel,singkat,,,,100.0,30.0,,,,,,110000000.0,False,24x7,,,False,False
+REQ-00208,train,ai_ml,kampus,formal,,,,,,70.0,inferensi,,,,270000000.0,False,standar,rack,True,False,False
+REQ-00209,train,cctv_nvr,mall kecil,formal,,,,48.0,14.0,,,,,,115000000.0,False,standar,,True,False,False
+REQ-00210,train,backup_server,perusahaan logistik,formal,,,,,,,,,,30.0,80000000.0,False,standar,tower,False,True,False
+REQ-00211,train,file_server,kantor akuntan,santai,75.0,,,,,,,,,4.0,75000000.0,False,standar,rack,True,False,False
+REQ-00212,val,dev_ci,agensi digital,santai,,,,,,,,,5.0,,50000000.0,False,standar,,False,False,False
+REQ-00213,val,ad_email,kantor pemerintah daerah,santai,40.0,,,,,,,,,,50000000.0,True,24x7,tower,,False,False
+REQ-00214,train,cctv_nvr,sekolah,formal,,,,48.0,60.0,,,,,,,False,standar,,,False,False
+REQ-00215,train,file_server,sekolah,santai,60.0,,,,,,,,,2.0,80000000.0,False,standar,tower,False,True,False
+REQ-00216,train,file_server,UMKM percetakan,formal,8.0,,,,,,,,,8.0,50000000.0,False,standar,,True,False,False
+REQ-00217,train,virtualization,bank perkreditan rakyat,singkat,,,30.0,,,,,,,,230000000.0,False,24x7,,,False,True
+REQ-00218,test,perlu_klarifikasi,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00219,train,cctv_nvr,hotel,formal,,,,24.0,30.0,,,,,,,False,24x7,rack,True,False,False
+REQ-00220,train,virtualization,bank perkreditan rakyat,santai,,,30.0,,,,,,,,,False,standar,rack,True,False,False
+REQ-00221,train,database_erp,koperasi simpan pinjam,singkat,8.0,,,,,,,,,1.0,29000000.0,False,standar,,,False,False
+REQ-00222,train,cctv_nvr,perumahan cluster,santai,,,,24.0,14.0,,,,,,,False,standar,,,False,False
+REQ-00223,test,ai_ml,studio animasi,santai,,,,,,32.0,inferensi,,,,165000000.0,False,standar,,True,False,False
+REQ-00224,train,web_hosting,sekolah,santai,,10000.0,,,,,,,,2.0,50000000.0,False,24x7,,False,False,True
+REQ-00225,train,database_erp,klinik,santai,75.0,,,,,,,,,4.0,65000000.0,False,standar,,,False,False
+REQ-00226,train,perlu_klarifikasi,UMKM,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00227,val,game_server,sekolah (ekskul),santai,,,,,,,,30.0,,,,False,24x7,tower,False,False,False
+REQ-00228,val,file_server,perusahaan kontraktor,santai,20.0,,,,,,,,,16.0,45000000.0,False,standar,tower,,True,False
+REQ-00229,test,backup_server,perusahaan logistik,santai,,,,,,,,,,8.0,65000000.0,True,standar,rack,True,False,False
+REQ-00230,train,virtualization,kantor pemerintah daerah,formal,,,20.0,,,,,,,,250000000.0,False,24x7,,False,False,False
+REQ-00231,train,game_server,kreator konten,formal,,,,,,,,50.0,,,30000000.0,False,standar,,,False,False
+REQ-00232,train,di_luar_cakupan,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00233,train,database_erp,distributor sembako,formal,40.0,,,,,,,,,1.0,,False,standar,,,False,False
+REQ-00234,train,perlu_klarifikasi,perorangan,santai,,,,,,,,,,,50000000.0,False,standar,,,False,False
+REQ-00235,train,virtualization,perusahaan logistik,formal,,,20.0,,,,,,,,250000000.0,False,24x7,,False,False,False
+REQ-00236,train,web_hosting,media berita lokal,singkat,,500.0,,,,,,,,0.5,80000000.0,False,24x7,,True,False,False
+REQ-00237,train,database_erp,koperasi simpan pinjam,formal,20.0,,,,,,,,,2.0,90000000.0,False,standar,,False,False,False
+REQ-00238,train,ad_email,pabrik,santai,300.0,,,,,,,,,,90000000.0,False,24x7,,,False,False
+REQ-00239,train,virtualization,kantor pemerintah daerah,santai,,,40.0,,,,,,,,,False,24x7,tower,False,True,False
+REQ-00240,train,di_luar_cakupan,perorangan,santai,,,,,,,,,,,20000000.0,False,standar,,,False,False
+REQ-00241,test,dev_ci,agensi digital,santai,,,,,,,,,15.0,,65000000.0,False,standar,tower,False,True,False
+REQ-00242,test,web_hosting,sekolah,singkat,,100000.0,,,,,,,,0.5,260000000.0,False,24x7,,True,False,False
+REQ-00243,train,ai_ml,startup AI,santai,,,,,,8.0,inferensi,,,,60000000.0,False,standar,,False,False,False
+REQ-00244,train,database_erp,klinik,formal,8.0,,,,,,,,,4.0,55000000.0,False,standar,,False,False,False
+REQ-00245,train,database_erp,koperasi simpan pinjam,formal,12.0,,,,,,,,,4.0,115000000.0,False,24x7,,,False,False
+REQ-00246,train,virtualization,kampus,formal,,,15.0,,,,,,,,185000000.0,True,standar,,True,False,False
+REQ-00247,train,web_hosting,sekolah,singkat,,1000.0,,,,,,,,1.0,115000000.0,False,24x7,,False,False,False
+REQ-00248,val,game_server,kreator konten,santai,,,,,,,,30.0,,,,False,standar,rack,True,False,False
+REQ-00249,train,cctv_nvr,perumahan cluster,formal,,,,100.0,60.0,,,,,,200000000.0,False,24x7,,True,False,False
+REQ-00250,train,ad_email,kantor pemerintah daerah,formal,8.0,,,,,,,,,,40000000.0,False,24x7,,False,False,False
+REQ-00251,val,ad_email,perusahaan asuransi,santai,50.0,,,,,,,,,,85000000.0,False,standar,,True,False,False
+REQ-00252,train,virtualization,kampus,singkat,,,4.0,,,,,,,,55000000.0,False,standar,,,False,False
+REQ-00253,train,cctv_nvr,perumahan cluster,formal,,,,100.0,30.0,,,,,,,False,standar,,False,False,True
+REQ-00254,test,file_server,kantor akuntan,singkat,5.0,,,,,,,,,8.0,70000000.0,True,standar,tower,False,True,False
+REQ-00255,train,game_server,sekolah (ekskul),formal,,,,,,,,80.0,,,55000000.0,False,standar,,False,False,False
+REQ-00256,test,dev_ci,startup,santai,,,,,,,,,3.0,,,False,24x7,tower,,False,False
+REQ-00257,train,cctv_nvr,perumahan cluster,formal,,,,24.0,30.0,,,,,,45000000.0,False,24x7,tower,,True,False
+REQ-00258,test,ai_ml,software house,formal,,,,,,32.0,inferensi,,,,,False,standar,,False,False,False
+REQ-00259,val,web_hosting,travel umroh,santai,,5000.0,,,,,,,,0.5,60000000.0,False,standar,,True,False,False
+REQ-00260,train,ai_ml,startup AI,santai,,,,,,70.0,inferensi,,,,210000000.0,False,24x7,,,False,False
+REQ-00261,test,game_server,komunitas game,santai,,,,,,,,10.0,,,45000000.0,False,standar,,True,False,False
+REQ-00262,train,web_hosting,sekolah,formal,,5000.0,,,,,,,,1.0,25000000.0,False,24x7,,True,False,True
+REQ-00263,train,dev_ci,tim IT internal bank,singkat,,,,,,,,,30.0,,210000000.0,False,standar,,False,False,False
+REQ-00264,train,ai_ml,perusahaan fintech,formal,,,,,,7.0,fine_tuning,,,,75000000.0,False,24x7,,False,False,False
+REQ-00265,train,file_server,kantor konsultan pajak,formal,15.0,,,,,,,,,16.0,65000000.0,True,standar,,False,False,False
+REQ-00266,val,cctv_nvr,SPBU,santai,,,,48.0,14.0,,,,,,115000000.0,False,24x7,tower,,True,False
+REQ-00267,train,ai_ml,perusahaan fintech,santai,,,,,,8.0,fine_tuning,,,,80000000.0,False,standar,,,False,False
+REQ-00268,train,file_server,kantor notaris,santai,100.0,,,,,,,,,4.0,45000000.0,False,standar,,True,False,False
+REQ-00269,train,database_erp,rumah sakit,formal,30.0,,,,,,,,,4.0,50000000.0,False,24x7,tower,,True,False
+REQ-00270,train,cctv_nvr,sekolah,formal,,,,8.0,30.0,,,,,,90000000.0,False,24x7,,True,False,False
+REQ-00271,test,di_luar_cakupan,perorangan,singkat,,,,,,,,,,,,False,standar,,,False,False
+REQ-00272,train,perlu_klarifikasi,UMKM,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00273,train,cctv_nvr,perumahan cluster,santai,,,,100.0,14.0,,,,,,145000000.0,True,standar,,True,False,False
+REQ-00274,train,file_server,perusahaan kontraktor,santai,25.0,,,,,,,,,30.0,65000000.0,True,24x7,,True,False,True
+REQ-00275,test,dev_ci,agensi digital,formal,,,,,,,,,3.0,,50000000.0,False,standar,,True,False,True
+REQ-00276,train,perlu_klarifikasi,UMKM,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00277,train,ai_ml,software house,singkat,,,,,,14.0,fine_tuning,,,,60000000.0,False,standar,,,False,False
+REQ-00278,train,ai_ml,startup AI,santai,,,,,,32.0,fine_tuning,,,,110000000.0,False,standar,rack,True,False,True
+REQ-00279,train,database_erp,minimarket berjaringan,santai,100.0,,,,,,,,,0.5,210000000.0,False,24x7,,,False,False
+REQ-00280,train,virtualization,software house,formal,,,8.0,,,,,,,,95000000.0,False,24x7,,,False,False
+REQ-00281,train,cctv_nvr,gudang,formal,,,,64.0,60.0,,,,,,240000000.0,False,24x7,,True,False,False
+REQ-00282,train,web_hosting,toko online,santai,,1000.0,,,,,,,,0.5,70000000.0,False,standar,tower,,True,False
+REQ-00283,train,dev_ci,tim IT internal bank,formal,,,,,,,,,20.0,,130000000.0,False,standar,,,False,False
+REQ-00284,test,database_erp,koperasi simpan pinjam,santai,200.0,,,,,,,,,2.0,340000000.0,True,24x7,,,False,False
+REQ-00285,train,virtualization,kantor pemerintah daerah,santai,,,10.0,,,,,,,,155000000.0,False,24x7,,True,False,False
+REQ-00286,train,backup_server,rumah sakit,santai,,,,,,,,,,80.0,155000000.0,False,standar,tower,False,True,False
+REQ-00287,train,file_server,kantor notaris,formal,20.0,,,,,,,,,16.0,45000000.0,False,standar,,True,False,False
+REQ-00288,train,virtualization,kantor pemerintah daerah,formal,,,12.0,,,,,,,,180000000.0,False,standar,,True,False,False
+REQ-00289,train,cctv_nvr,pabrik,formal,,,,48.0,7.0,,,,,,,False,24x7,tower,,True,False
+REQ-00290,val,backup_server,software house,santai,,,,,,,,,,100.0,200000000.0,False,24x7,,False,False,False
+REQ-00291,train,ai_ml,startup AI,formal,,,,,,7.0,fine_tuning,,,,50000000.0,False,standar,,,False,False
+REQ-00292,train,ai_ml,software house,santai,,,,,,70.0,inferensi,,,,320000000.0,False,standar,rack,True,False,False
+REQ-00293,test,virtualization,perusahaan logistik,formal,,,5.0,,,,,,,,110000000.0,True,24x7,,True,False,False
+REQ-00294,val,dev_ci,agensi digital,formal,,,,,,,,,8.0,,,False,24x7,tower,,False,False
+REQ-00295,train,ad_email,pabrik,santai,30.0,,,,,,,,,,80000000.0,True,24x7,,True,False,False
+REQ-00296,train,ai_ml,studio animasi,santai,,,,,,7.0,inferensi,,,,110000000.0,False,standar,,True,False,False
+REQ-00297,train,ai_ml,startup AI,santai,,,,,,7.0,inferensi,,,,65000000.0,False,standar,,,False,False
+REQ-00298,test,ad_email,kantor hukum,santai,40.0,,,,,,,,,,35000000.0,True,standar,rack,True,False,False
+REQ-00299,train,dev_ci,tim IT internal bank,singkat,,,,,,,,,30.0,,185000000.0,False,standar,,,False,True
+REQ-00300,train,backup_server,kantor akuntan,santai,,,,,,,,,,100.0,240000000.0,False,24x7,,True,False,False
+REQ-00301,train,ai_ml,lab riset,formal,,,,,,7.0,fine_tuning,,,,100000000.0,True,standar,tower,,True,False
+REQ-00302,train,file_server,studio desain,santai,50.0,,,,,,,,,20.0,90000000.0,False,standar,tower,False,False,False
+REQ-00303,train,cctv_nvr,sekolah,santai,,,,100.0,60.0,,,,,,185000000.0,False,standar,,False,False,False
+REQ-00304,train,file_server,kantor notaris,formal,12.0,,,,,,,,,1.0,100000000.0,False,24x7,rack,True,False,False
+REQ-00305,train,backup_server,software house,formal,,,,,,,,,,30.0,70000000.0,False,standar,tower,False,True,False
+REQ-00306,val,virtualization,kantor pemerintah daerah,formal,,,20.0,,,,,,,,,False,standar,,,False,False
+REQ-00307,train,database_erp,hotel,formal,10.0,,,,,,,,,4.0,115000000.0,False,24x7,,,False,False
+REQ-00308,val,backup_server,software house,santai,,,,,,,,,,4.0,45000000.0,True,24x7,rack,True,False,False
+REQ-00309,test,ai_ml,studio animasi,formal,,,,,,32.0,inferensi,,,,,False,standar,,,False,False
+REQ-00310,train,ad_email,perusahaan asuransi,santai,60.0,,,,,,,,,,,False,standar,,True,False,False
+REQ-00311,train,file_server,sekolah,formal,150.0,,,,,,,,,2.0,90000000.0,False,24x7,tower,,True,False
+REQ-00312,train,backup_server,kampus,formal,,,,,,,,,,30.0,65000000.0,False,standar,,,False,False
+REQ-00313,test,backup_server,rumah sakit,santai,,,,,,,,,,20.0,85000000.0,True,standar,,False,False,False
+REQ-00314,train,backup_server,kampus,formal,,,,,,,,,,50.0,95000000.0,False,24x7,,,False,False
+REQ-00315,val,perlu_klarifikasi,UMKM,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00316,train,ad_email,perusahaan asuransi,formal,30.0,,,,,,,,,,,False,24x7,tower,False,True,False
+REQ-00317,train,virtualization,kampus,singkat,,,10.0,,,,,,,,135000000.0,False,24x7,,,False,False
+REQ-00318,train,file_server,perusahaan kontraktor,santai,60.0,,,,,,,,,6.0,75000000.0,False,24x7,,,False,False
+REQ-00319,train,file_server,kantor notaris,santai,150.0,,,,,,,,,30.0,45000000.0,False,standar,,True,False,False
+REQ-00320,test,file_server,studio desain,singkat,200.0,,,,,,,,,4.0,70000000.0,False,24x7,tower,False,True,False
+REQ-00321,test,file_server,UMKM percetakan,santai,100.0,,,,,,,,,30.0,115000000.0,False,standar,,False,False,False
+REQ-00322,train,ai_ml,perusahaan fintech,formal,,,,,,7.0,inferensi,,,,135000000.0,False,24x7,,,False,False
+REQ-00323,train,ad_email,sekolah,formal,50.0,,,,,,,,,,45000000.0,True,standar,,True,False,True
+REQ-00324,train,file_server,kantor notaris,formal,40.0,,,,,,,,,20.0,65000000.0,False,standar,tower,,True,False
+REQ-00325,val,web_hosting,toko online,santai,,10000.0,,,,,,,,2.0,,False,standar,,True,False,False
+REQ-00326,train,ad_email,sekolah,singkat,8.0,,,,,,,,,,70000000.0,False,24x7,,True,False,False
+REQ-00327,test,file_server,kantor notaris,formal,50.0,,,,,,,,,16.0,35000000.0,False,standar,,True,False,False
+REQ-00328,train,cctv_nvr,sekolah,formal,,,,24.0,14.0,,,,,,90000000.0,True,24x7,,False,False,False
+REQ-00329,train,database_erp,distributor sembako,singkat,8.0,,,,,,,,,0.5,70000000.0,False,24x7,,True,False,False
+REQ-00330,test,dev_ci,software house,santai,,,,,,,,,3.0,,,False,standar,,,False,False
+REQ-00331,train,backup_server,kampus,singkat,,,,,,,,,,8.0,35000000.0,False,24x7,tower,False,True,False
+REQ-00332,val,file_server,kantor akuntan,formal,50.0,,,,,,,,,40.0,95000000.0,False,standar,,True,False,False
+REQ-00333,train,web_hosting,toko online,santai,,1000.0,,,,,,,,0.5,40000000.0,False,24x7,,True,False,False
+REQ-00334,train,database_erp,minimarket berjaringan,formal,12.0,,,,,,,,,4.0,,False,24x7,,,False,False
+REQ-00335,train,cctv_nvr,pabrik,formal,,,,100.0,30.0,,,,,,250000000.0,False,24x7,,,False,False
+REQ-00336,train,database_erp,minimarket berjaringan,santai,75.0,,,,,,,,,0.5,120000000.0,False,24x7,rack,True,False,False
+REQ-00337,val,file_server,kantor notaris,santai,200.0,,,,,,,,,4.0,55000000.0,False,standar,,False,False,False
+REQ-00338,train,file_server,kantor notaris,formal,30.0,,,,,,,,,1.0,65000000.0,False,standar,rack,True,False,False
+REQ-00339,train,backup_server,software house,singkat,,,,,,,,,,4.0,55000000.0,False,standar,,False,False,False
+REQ-00340,train,database_erp,klinik,santai,12.0,,,,,,,,,2.0,,False,24x7,,True,False,True
+REQ-00341,train,backup_server,rumah sakit,singkat,,,,,,,,,,4.0,45000000.0,False,standar,rack,True,False,False
+REQ-00342,train,ai_ml,perusahaan fintech,santai,,,,,,32.0,inferensi,,,,185000000.0,True,standar,,True,False,False
+REQ-00343,test,web_hosting,sekolah,formal,,2000.0,,,,,,,,2.0,80000000.0,False,24x7,,,False,False
+REQ-00344,train,file_server,kantor konsultan pajak,formal,12.0,,,,,,,,,16.0,40000000.0,False,standar,tower,,False,False
+REQ-00345,train,file_server,kantor akuntan,formal,60.0,,,,,,,,,2.0,100000000.0,False,standar,rack,True,False,False
+REQ-00346,train,ai_ml,perusahaan fintech,santai,,,,,,14.0,inferensi,,,,115000000.0,False,standar,,,False,False
+REQ-00347,train,game_server,warnet esports,formal,,,,,,,,20.0,,,27000000.0,False,standar,,False,False,False
+REQ-00348,train,backup_server,rumah sakit,santai,,,,,,,,,,4.0,55000000.0,False,standar,,True,False,False
+REQ-00349,train,di_luar_cakupan,perorangan,singkat,,,,,,,,,,,,False,standar,,,False,False
+REQ-00350,train,web_hosting,agensi digital,santai,,100000.0,,,,,,,,0.5,190000000.0,False,standar,,,False,False
+REQ-00351,train,web_hosting,travel umroh,formal,,2000.0,,,,,,,,2.0,,False,standar,,True,False,False
+REQ-00352,train,ai_ml,perusahaan fintech,singkat,,,,,,70.0,inferensi,,,,135000000.0,False,standar,,True,False,False
+REQ-00353,val,file_server,perusahaan kontraktor,formal,10.0,,,,,,,,,20.0,35000000.0,False,standar,,,False,False
+REQ-00354,train,dev_ci,startup,formal,,,,,,,,,10.0,,65000000.0,False,standar,,True,False,False
+REQ-00355,train,file_server,studio desain,santai,25.0,,,,,,,,,60.0,115000000.0,False,standar,,,False,False
+REQ-00356,train,cctv_nvr,sekolah,formal,,,,24.0,60.0,,,,,,95000000.0,False,24x7,,,False,False
+REQ-00357,train,database_erp,hotel,santai,40.0,,,,,,,,,1.0,80000000.0,False,24x7,tower,,True,False
+REQ-00358,train,backup_server,kampus,santai,,,,,,,,,,80.0,150000000.0,False,standar,,,False,False
+REQ-00359,train,dev_ci,software house,formal,,,,,,,,,5.0,,30000000.0,False,standar,,False,False,False
+REQ-00360,train,web_hosting,agensi digital,santai,,500.0,,,,,,,,0.5,100000000.0,False,24x7,rack,True,False,False
+REQ-00361,val,ai_ml,lab riset,santai,,,,,,8.0,inferensi,,,,85000000.0,False,standar,,True,False,False
+REQ-00362,val,file_server,sekolah,santai,10.0,,,,,,,,,40.0,75000000.0,False,standar,tower,,True,False
+REQ-00363,val,dev_ci,tim IT internal bank,santai,,,,,,,,,3.0,,85000000.0,True,standar,,,False,False
+REQ-00364,train,file_server,perusahaan kontraktor,formal,50.0,,,,,,,,,2.0,,False,24x7,rack,True,False,False
+REQ-00365,train,web_hosting,sekolah,singkat,,50000.0,,,,,,,,0.5,120000000.0,False,24x7,,,False,False
+REQ-00366,train,game_server,warnet esports,formal,,,,,,,,30.0,,,30000000.0,False,24x7,tower,,True,False
+REQ-00367,train,dev_ci,startup,formal,,,,,,,,,8.0,,80000000.0,True,24x7,,True,False,False
+REQ-00368,train,cctv_nvr,pabrik,formal,,,,24.0,30.0,,,,,,50000000.0,False,24x7,rack,True,False,False
+REQ-00369,train,file_server,sekolah,santai,5.0,,,,,,,,,2.0,45000000.0,False,standar,rack,True,False,False
+REQ-00370,train,virtualization,ISP lokal,santai,,,40.0,,,,,,,,250000000.0,False,standar,,,False,False
+REQ-00371,test,backup_server,software house,santai,,,,,,,,,,80.0,210000000.0,False,standar,rack,True,False,False
+REQ-00372,test,virtualization,perusahaan logistik,santai,,,30.0,,,,,,,,380000000.0,False,standar,rack,True,False,False
+REQ-00373,val,virtualization,ISP lokal,formal,,,15.0,,,,,,,,,False,24x7,rack,True,False,False
+REQ-00374,val,database_erp,koperasi simpan pinjam,singkat,100.0,,,,,,,,,2.0,,False,standar,,False,False,False
+REQ-00375,train,virtualization,perusahaan logistik,santai,,,6.0,,,,,,,,85000000.0,False,24x7,,False,False,False
+REQ-00376,train,ai_ml,kampus,formal,,,,,,32.0,inferensi,,,,90000000.0,False,standar,rack,True,False,False
+REQ-00377,train,game_server,kreator konten,singkat,,,,,,,,80.0,,,55000000.0,False,24x7,,True,False,False
+REQ-00378,train,ad_email,kantor pemerintah daerah,formal,200.0,,,,,,,,,,,False,24x7,,,False,False
+REQ-00379,train,backup_server,software house,formal,,,,,,,,,,20.0,105000000.0,False,24x7,rack,True,False,False
+REQ-00380,train,ad_email,pabrik,singkat,15.0,,,,,,,,,,55000000.0,True,24x7,,,False,False
+REQ-00381,test,dev_ci,agensi digital,santai,,,,,,,,,20.0,,155000000.0,False,standar,tower,False,False,False
+REQ-00382,train,file_server,sekolah,formal,300.0,,,,,,,,,10.0,,False,standar,rack,True,False,False
+REQ-00383,train,cctv_nvr,perumahan cluster,singkat,,,,32.0,14.0,,,,,,,False,24x7,,True,False,True
+REQ-00384,test,ai_ml,startup AI,formal,,,,,,7.0,inferensi,,,,110000000.0,True,24x7,tower,,False,False
+REQ-00385,train,dev_ci,agensi digital,singkat,,,,,,,,,15.0,,140000000.0,False,standar,,False,False,False
+REQ-00386,train,virtualization,software house,santai,,,6.0,,,,,,,,100000000.0,False,24x7,rack,True,False,False
+REQ-00387,test,ad_email,sekolah,formal,200.0,,,,,,,,,,90000000.0,False,standar,,True,False,False
+REQ-00388,val,cctv_nvr,sekolah,formal,,,,16.0,7.0,,,,,,75000000.0,False,24x7,,False,False,False
+REQ-00389,train,virtualization,software house,formal,,,15.0,,,,,,,,,False,standar,,,False,False
+REQ-00390,test,file_server,kantor akuntan,formal,20.0,,,,,,,,,10.0,28000000.0,False,standar,,,False,False
+REQ-00391,train,backup_server,kampus,formal,,,,,,,,,,8.0,30000000.0,False,standar,,,False,False
+REQ-00392,val,virtualization,bank perkreditan rakyat,formal,,,20.0,,,,,,,,195000000.0,False,24x7,,,False,False
+REQ-00393,val,game_server,warnet esports,formal,,,,,,,,100.0,,,45000000.0,False,24x7,tower,,True,False
+REQ-00394,val,cctv_nvr,perumahan cluster,formal,,,,16.0,7.0,,,,,,85000000.0,False,24x7,rack,True,False,False
+REQ-00395,train,web_hosting,toko online,formal,,10000.0,,,,,,,,0.5,75000000.0,False,24x7,rack,True,False,False
+REQ-00396,test,database_erp,distributor sembako,santai,25.0,,,,,,,,,1.0,,False,24x7,,,False,False
+REQ-00397,train,virtualization,perusahaan logistik,santai,,,20.0,,,,,,,,90000000.0,True,24x7,,,False,True
+REQ-00398,train,ad_email,sekolah,santai,8.0,,,,,,,,,,24000000.0,True,24x7,tower,,False,False
+REQ-00399,train,database_erp,distributor sembako,santai,25.0,,,,,,,,,2.0,40000000.0,False,24x7,,,False,False
+REQ-00400,test,file_server,perusahaan kontraktor,formal,40.0,,,,,,,,,6.0,50000000.0,False,24x7,,,False,False
+REQ-00401,test,database_erp,rumah sakit,formal,50.0,,,,,,,,,0.5,60000000.0,False,standar,tower,,False,False
+REQ-00402,val,database_erp,rumah sakit,formal,150.0,,,,,,,,,0.5,110000000.0,True,24x7,tower,,False,False
+REQ-00403,val,ai_ml,lab riset,formal,,,,,,32.0,inferensi,,,,90000000.0,False,24x7,,False,False,False
+REQ-00404,val,game_server,komunitas game,santai,,,,,,,,30.0,,,75000000.0,False,standar,,True,False,False
+REQ-00405,train,ai_ml,software house,formal,,,,,,7.0,fine_tuning,,,,125000000.0,False,24x7,,True,False,False
+REQ-00406,val,ai_ml,lab riset,santai,,,,,,70.0,fine_tuning,,,,350000000.0,False,standar,rack,True,False,False
+REQ-00407,train,di_luar_cakupan,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00408,val,database_erp,klinik,formal,50.0,,,,,,,,,2.0,85000000.0,True,24x7,,False,False,False
+REQ-00409,train,file_server,UMKM percetakan,formal,5.0,,,,,,,,,2.0,50000000.0,False,24x7,tower,,True,False
+REQ-00410,train,backup_server,rumah sakit,santai,,,,,,,,,,8.0,50000000.0,False,standar,,,False,False
+REQ-00411,train,dev_ci,agensi digital,santai,,,,,,,,,5.0,,70000000.0,False,standar,,,False,False
+REQ-00412,train,virtualization,bank perkreditan rakyat,formal,,,8.0,,,,,,,,90000000.0,False,standar,,,False,False
+REQ-00413,train,dev_ci,software house,formal,,,,,,,,,8.0,,125000000.0,False,24x7,,False,False,False
+REQ-00414,val,ai_ml,startup AI,santai,,,,,,14.0,inferensi,,,,135000000.0,False,24x7,,False,False,False
+REQ-00415,train,ai_ml,software house,formal,,,,,,8.0,inferensi,,,,45000000.0,False,standar,tower,False,False,False
+REQ-00416,train,game_server,kreator konten,santai,,,,,,,,100.0,,,60000000.0,False,24x7,,False,False,False
+REQ-00417,train,web_hosting,agensi digital,formal,,5000.0,,,,,,,,0.5,45000000.0,False,standar,,,False,False
+REQ-00418,test,web_hosting,sekolah,singkat,,100000.0,,,,,,,,0.5,180000000.0,False,standar,,False,False,False
+REQ-00419,train,dev_ci,software house,formal,,,,,,,,,20.0,,60000000.0,False,standar,,False,False,False
+REQ-00420,train,game_server,kreator konten,formal,,,,,,,,10.0,,,,False,standar,,,False,False
+REQ-00421,train,database_erp,hotel,santai,25.0,,,,,,,,,4.0,125000000.0,False,standar,,,False,False
+REQ-00422,train,web_hosting,travel umroh,santai,,50000.0,,,,,,,,0.5,,False,standar,,,False,False
+REQ-00423,train,cctv_nvr,hotel,santai,,,,64.0,60.0,,,,,,280000000.0,False,24x7,,False,False,False
+REQ-00424,val,file_server,kantor konsultan pajak,santai,60.0,,,,,,,,,30.0,75000000.0,False,standar,tower,False,True,False
+REQ-00425,train,file_server,kantor konsultan pajak,formal,60.0,,,,,,,,,40.0,95000000.0,False,standar,,,False,False
+REQ-00426,train,ad_email,sekolah,formal,12.0,,,,,,,,,,45000000.0,False,24x7,tower,,False,False
+REQ-00427,train,web_hosting,media berita lokal,santai,,5000.0,,,,,,,,0.5,90000000.0,False,24x7,,,False,False
+REQ-00428,train,cctv_nvr,mall kecil,formal,,,,24.0,7.0,,,,,,45000000.0,True,24x7,,False,False,False
+REQ-00429,train,file_server,perusahaan kontraktor,singkat,100.0,,,,,,,,,6.0,30000000.0,False,standar,tower,,True,True
+REQ-00430,val,cctv_nvr,hotel,formal,,,,24.0,60.0,,,,,,85000000.0,False,24x7,,,False,False
+REQ-00431,train,database_erp,hotel,formal,5.0,,,,,,,,,4.0,95000000.0,True,standar,,,False,False
+REQ-00432,train,ai_ml,software house,formal,,,,,,70.0,fine_tuning,,,,510000000.0,False,standar,,,False,False
+REQ-00433,train,ad_email,sekolah,formal,15.0,,,,,,,,,,40000000.0,False,24x7,,True,False,False
+REQ-00434,train,backup_server,kampus,santai,,,,,,,,,,30.0,85000000.0,True,24x7,,,False,False
+REQ-00435,train,web_hosting,media berita lokal,santai,,50000.0,,,,,,,,1.0,55000000.0,True,24x7,,,False,True
+REQ-00436,train,backup_server,perusahaan logistik,formal,,,,,,,,,,12.0,65000000.0,False,standar,,False,False,False
+REQ-00437,train,database_erp,minimarket berjaringan,formal,10.0,,,,,,,,,0.5,60000000.0,True,standar,,True,False,False
+REQ-00438,train,ad_email,perusahaan asuransi,santai,15.0,,,,,,,,,,,False,standar,,False,False,False
+REQ-00439,train,file_server,kantor notaris,santai,12.0,,,,,,,,,10.0,75000000.0,False,standar,,True,False,False
+REQ-00440,val,virtualization,kampus,singkat,,,40.0,,,,,,,,200000000.0,False,standar,rack,True,False,False
+REQ-00441,train,di_luar_cakupan,perorangan,formal,,,,,,,,,,,20000000.0,False,standar,,,False,False
+REQ-00442,train,web_hosting,agensi digital,santai,,50000.0,,,,,,,,0.5,55000000.0,False,standar,rack,True,False,False
+REQ-00443,test,database_erp,koperasi simpan pinjam,formal,75.0,,,,,,,,,0.5,100000000.0,False,24x7,rack,True,False,False
+REQ-00444,train,backup_server,kantor akuntan,formal,,,,,,,,,,20.0,75000000.0,False,24x7,,,False,False
+REQ-00445,test,cctv_nvr,hotel,formal,,,,32.0,14.0,,,,,,95000000.0,False,24x7,,False,False,False
+REQ-00446,train,ai_ml,startup AI,formal,,,,,,14.0,inferensi,,,,115000000.0,False,24x7,,,False,False
+REQ-00447,train,backup_server,rumah sakit,singkat,,,,,,,,,,100.0,,False,standar,,True,False,True
+REQ-00448,train,file_server,UMKM percetakan,formal,20.0,,,,,,,,,20.0,,False,standar,,True,False,True
+REQ-00449,train,web_hosting,media berita lokal,santai,,10000.0,,,,,,,,0.5,35000000.0,False,standar,rack,True,False,False
+REQ-00450,train,di_luar_cakupan,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00451,train,cctv_nvr,SPBU,santai,,,,8.0,7.0,,,,,,40000000.0,True,24x7,,False,False,True
+REQ-00452,train,ai_ml,startup AI,formal,,,,,,7.0,inferensi,,,,100000000.0,False,standar,,False,False,False
+REQ-00453,train,file_server,kantor notaris,formal,50.0,,,,,,,,,4.0,75000000.0,False,standar,,True,False,False
+REQ-00454,test,ai_ml,lab riset,formal,,,,,,70.0,fine_tuning,,,,620000000.0,False,standar,,True,False,False
+REQ-00455,train,cctv_nvr,sekolah,formal,,,,64.0,14.0,,,,,,90000000.0,False,24x7,,,False,False
+REQ-00456,train,ai_ml,perusahaan fintech,formal,,,,,,70.0,inferensi,,,,270000000.0,False,standar,tower,False,False,False
+REQ-00457,train,database_erp,distributor sembako,santai,40.0,,,,,,,,,2.0,50000000.0,False,24x7,,False,False,False
+REQ-00458,train,cctv_nvr,sekolah,formal,,,,16.0,60.0,,,,,,,False,standar,tower,,True,True
+REQ-00459,train,ai_ml,software house,santai,,,,,,32.0,fine_tuning,,,,330000000.0,False,standar,,False,False,False
+REQ-00460,train,web_hosting,media berita lokal,santai,,50000.0,,,,,,,,2.0,80000000.0,False,standar,,True,False,False
+REQ-00461,val,database_erp,koperasi simpan pinjam,formal,20.0,,,,,,,,,1.0,45000000.0,False,24x7,,True,False,False
+REQ-00462,val,cctv_nvr,perumahan cluster,formal,,,,16.0,30.0,,,,,,95000000.0,False,24x7,,True,False,False
+REQ-00463,train,ad_email,kantor pemerintah daerah,formal,15.0,,,,,,,,,,60000000.0,False,24x7,,,False,False
+REQ-00464,val,database_erp,rumah sakit,singkat,75.0,,,,,,,,,2.0,65000000.0,True,24x7,,,False,False
+REQ-00465,train,virtualization,software house,santai,,,20.0,,,,,,,,190000000.0,True,standar,tower,False,False,False
+REQ-00466,train,game_server,warnet esports,santai,,,,,,,,80.0,,,55000000.0,False,24x7,,,False,True
+REQ-00467,train,virtualization,ISP lokal,formal,,,10.0,,,,,,,,55000000.0,False,standar,,False,False,True
+REQ-00468,val,virtualization,kampus,santai,,,12.0,,,,,,,,130000000.0,False,standar,tower,,False,False
+REQ-00469,val,ai_ml,startup AI,santai,,,,,,32.0,inferensi,,,,,False,24x7,,,False,False
+REQ-00470,train,database_erp,rumah sakit,formal,150.0,,,,,,,,,2.0,170000000.0,False,24x7,tower,,True,False
+REQ-00471,train,backup_server,kantor akuntan,formal,,,,,,,,,,30.0,55000000.0,False,standar,rack,True,False,False
+REQ-00472,train,backup_server,kantor akuntan,formal,,,,,,,,,,12.0,70000000.0,False,24x7,,False,False,False
+REQ-00473,val,virtualization,perusahaan logistik,formal,,,8.0,,,,,,,,65000000.0,False,24x7,,,False,True
+REQ-00474,train,ai_ml,lab riset,santai,,,,,,8.0,inferensi,,,,,False,standar,rack,True,False,False
+REQ-00475,train,dev_ci,software house,formal,,,,,,,,,3.0,,30000000.0,False,standar,,,False,False
+REQ-00476,train,ad_email,sekolah,santai,8.0,,,,,,,,,,55000000.0,False,standar,,False,False,False
+REQ-00477,train,game_server,komunitas game,santai,,,,,,,,10.0,,,35000000.0,False,24x7,,,False,False
+REQ-00478,val,file_server,studio desain,formal,12.0,,,,,,,,,10.0,,False,24x7,tower,,False,False
+REQ-00479,train,backup_server,software house,santai,,,,,,,,,,30.0,140000000.0,False,24x7,,False,False,False
+REQ-00480,train,virtualization,bank perkreditan rakyat,santai,,,15.0,,,,,,,,210000000.0,False,24x7,,True,False,False
+REQ-00481,train,file_server,sekolah,formal,5.0,,,,,,,,,6.0,55000000.0,False,standar,,,False,False
+REQ-00482,train,perlu_klarifikasi,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00483,train,dev_ci,startup,formal,,,,,,,,,15.0,,155000000.0,False,standar,,,False,False
+REQ-00484,train,virtualization,software house,santai,,,5.0,,,,,,,,120000000.0,False,24x7,,False,False,False
+REQ-00485,train,database_erp,rumah sakit,santai,50.0,,,,,,,,,1.0,30000000.0,False,24x7,,False,False,True
+REQ-00486,train,virtualization,software house,santai,,,4.0,,,,,,,,80000000.0,False,standar,,,False,False
+REQ-00487,train,virtualization,perusahaan logistik,formal,,,3.0,,,,,,,,45000000.0,False,standar,rack,True,False,False
+REQ-00488,train,web_hosting,toko online,formal,,20000.0,,,,,,,,0.5,30000000.0,False,standar,,,False,False
+REQ-00489,test,backup_server,kantor akuntan,formal,,,,,,,,,,4.0,45000000.0,False,standar,tower,,True,False
+REQ-00490,train,web_hosting,toko online,formal,,100000.0,,,,,,,,1.0,,False,24x7,,,False,False
+REQ-00491,train,file_server,kantor notaris,santai,100.0,,,,,,,,,8.0,80000000.0,True,standar,,True,False,False
+REQ-00492,test,database_erp,distributor sembako,santai,12.0,,,,,,,,,0.5,60000000.0,False,standar,tower,False,False,False
+REQ-00493,test,dev_ci,tim IT internal bank,formal,,,,,,,,,30.0,,260000000.0,True,standar,,False,False,False
+REQ-00494,train,database_erp,distributor sembako,santai,5.0,,,,,,,,,4.0,110000000.0,True,24x7,,,False,False
+REQ-00495,train,file_server,kantor konsultan pajak,formal,30.0,,,,,,,,,8.0,45000000.0,False,standar,rack,True,False,True
+REQ-00496,train,ai_ml,kampus,formal,,,,,,32.0,inferensi,,,,190000000.0,True,standar,,False,False,False
+REQ-00497,train,ad_email,kantor pemerintah daerah,formal,8.0,,,,,,,,,,,False,standar,,,False,True
+REQ-00498,train,file_server,UMKM percetakan,formal,300.0,,,,,,,,,1.0,45000000.0,False,standar,,True,False,False
+REQ-00499,test,perlu_klarifikasi,UMKM,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00500,train,ai_ml,startup AI,singkat,,,,,,70.0,inferensi,,,,230000000.0,True,standar,,True,False,False
+REQ-00501,train,cctv_nvr,gudang,santai,,,,16.0,60.0,,,,,,100000000.0,False,standar,,False,False,False
+REQ-00502,train,di_luar_cakupan,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00503,train,dev_ci,startup,santai,,,,,,,,,10.0,,75000000.0,False,standar,,True,False,False
+REQ-00504,test,virtualization,kantor pemerintah daerah,formal,,,10.0,,,,,,,,50000000.0,False,24x7,,False,False,True
+REQ-00505,train,ad_email,sekolah,formal,200.0,,,,,,,,,,85000000.0,False,24x7,,,False,False
+REQ-00506,val,dev_ci,software house,formal,,,,,,,,,20.0,,,False,standar,,True,False,True
+REQ-00507,train,file_server,sekolah,formal,40.0,,,,,,,,,20.0,,False,24x7,,False,False,False
+REQ-00508,train,database_erp,koperasi simpan pinjam,singkat,40.0,,,,,,,,,0.5,80000000.0,False,standar,,,False,False
+REQ-00509,test,file_server,studio desain,santai,10.0,,,,,,,,,8.0,25000000.0,False,standar,,,False,False
+REQ-00510,train,web_hosting,sekolah,santai,,50000.0,,,,,,,,1.0,,False,standar,,False,False,False
+REQ-00511,train,dev_ci,software house,santai,,,,,,,,,5.0,,50000000.0,False,standar,,True,False,False
+REQ-00512,train,dev_ci,software house,santai,,,,,,,,,20.0,,125000000.0,False,standar,,,False,False
+REQ-00513,val,virtualization,software house,formal,,,20.0,,,,,,,,280000000.0,False,24x7,,False,False,False
+REQ-00514,train,virtualization,software house,formal,,,3.0,,,,,,,,40000000.0,False,24x7,,,False,False
+REQ-00515,train,web_hosting,sekolah,formal,,1000.0,,,,,,,,1.0,50000000.0,False,standar,,False,False,False
+REQ-00516,val,backup_server,kantor akuntan,formal,,,,,,,,,,20.0,40000000.0,False,standar,,,False,False
+REQ-00517,val,virtualization,bank perkreditan rakyat,formal,,,30.0,,,,,,,,170000000.0,False,24x7,,False,False,False
+REQ-00518,train,cctv_nvr,pabrik,formal,,,,64.0,30.0,,,,,,135000000.0,True,24x7,,False,False,False
+REQ-00519,test,perlu_klarifikasi,UMKM,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00520,test,web_hosting,toko online,singkat,,50000.0,,,,,,,,2.0,110000000.0,False,24x7,,,False,False
+REQ-00521,train,virtualization,ISP lokal,formal,,,5.0,,,,,,,,50000000.0,True,standar,,,False,False
+REQ-00522,train,ad_email,kantor pemerintah daerah,formal,30.0,,,,,,,,,,35000000.0,False,standar,,True,False,True
+REQ-00523,test,cctv_nvr,gudang,formal,,,,64.0,60.0,,,,,,,False,24x7,,,False,False
+REQ-00524,train,dev_ci,agensi digital,santai,,,,,,,,,3.0,,55000000.0,False,standar,,True,False,False
+REQ-00525,val,web_hosting,sekolah,formal,,100000.0,,,,,,,,2.0,125000000.0,False,standar,,,False,False
+REQ-00526,test,backup_server,software house,formal,,,,,,,,,,30.0,55000000.0,False,24x7,,,False,False
+REQ-00527,train,game_server,sekolah (ekskul),formal,,,,,,,,20.0,,,95000000.0,False,24x7,,,False,False
+REQ-00528,train,game_server,sekolah (ekskul),santai,,,,,,,,80.0,,,40000000.0,False,24x7,,,False,False
+REQ-00529,val,ai_ml,studio animasi,formal,,,,,,70.0,inferensi,,,,270000000.0,False,standar,tower,,False,False
+REQ-00530,train,perlu_klarifikasi,UMKM,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00531,train,file_server,kantor akuntan,formal,60.0,,,,,,,,,16.0,80000000.0,False,24x7,,,False,False
+REQ-00532,train,cctv_nvr,hotel,santai,,,,8.0,14.0,,,,,,35000000.0,False,standar,,True,False,False
+REQ-00533,test,web_hosting,agensi digital,singkat,,5000.0,,,,,,,,2.0,,False,standar,,False,False,False
+REQ-00534,val,database_erp,pabrik garmen,singkat,60.0,,,,,,,,,2.0,55000000.0,False,24x7,tower,,True,False
+REQ-00535,test,web_hosting,agensi digital,formal,,1000.0,,,,,,,,1.0,40000000.0,False,standar,,,False,True
+REQ-00536,train,file_server,perusahaan kontraktor,santai,150.0,,,,,,,,,2.0,75000000.0,False,24x7,rack,True,False,False
+REQ-00537,train,perlu_klarifikasi,UMKM,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00538,train,database_erp,koperasi simpan pinjam,santai,12.0,,,,,,,,,1.0,45000000.0,False,24x7,,,False,False
+REQ-00539,train,web_hosting,toko online,formal,,10000.0,,,,,,,,0.5,65000000.0,True,24x7,,True,False,False
+REQ-00540,train,database_erp,hotel,santai,60.0,,,,,,,,,2.0,45000000.0,False,24x7,tower,,True,False
+REQ-00541,train,file_server,sekolah,santai,60.0,,,,,,,,,8.0,45000000.0,False,standar,,,False,False
+REQ-00542,train,cctv_nvr,gudang,formal,,,,24.0,14.0,,,,,,80000000.0,False,24x7,,True,False,False
+REQ-00543,val,database_erp,rumah sakit,formal,30.0,,,,,,,,,1.0,40000000.0,False,24x7,tower,False,True,False
+REQ-00544,train,file_server,kantor notaris,formal,20.0,,,,,,,,,20.0,50000000.0,False,24x7,,,False,False
+REQ-00545,test,virtualization,bank perkreditan rakyat,santai,,,8.0,,,,,,,,,False,24x7,,False,False,False
+REQ-00546,train,web_hosting,toko online,santai,,1000.0,,,,,,,,1.0,55000000.0,False,24x7,,False,False,False
+REQ-00547,train,file_server,studio desain,santai,300.0,,,,,,,,,2.0,70000000.0,False,standar,,,False,False
+REQ-00548,train,database_erp,pabrik garmen,santai,40.0,,,,,,,,,1.0,90000000.0,False,standar,,,False,False
+REQ-00549,train,ai_ml,kampus,santai,,,,,,70.0,inferensi,,,,290000000.0,False,standar,tower,,True,False
+REQ-00550,train,file_server,UMKM percetakan,singkat,200.0,,,,,,,,,40.0,70000000.0,False,standar,,False,False,False
+REQ-00551,train,database_erp,pabrik garmen,singkat,25.0,,,,,,,,,2.0,90000000.0,False,standar,tower,,True,False
+REQ-00552,train,virtualization,perusahaan logistik,santai,,,4.0,,,,,,,,28000000.0,True,standar,tower,,True,True
+REQ-00553,train,database_erp,pabrik garmen,santai,30.0,,,,,,,,,1.0,110000000.0,False,24x7,,,False,False
+REQ-00554,train,web_hosting,sekolah,formal,,500.0,,,,,,,,1.0,22000000.0,False,standar,,False,False,True
+REQ-00555,train,ad_email,pabrik,formal,8.0,,,,,,,,,,35000000.0,False,24x7,,,False,False
+REQ-00556,test,ad_email,sekolah,formal,10.0,,,,,,,,,,,False,24x7,,True,False,False
+REQ-00557,test,virtualization,kantor pemerintah daerah,formal,,,5.0,,,,,,,,,False,24x7,,False,False,False
+REQ-00558,val,cctv_nvr,SPBU,singkat,,,,64.0,14.0,,,,,,,False,standar,,False,False,False
+REQ-00559,train,database_erp,koperasi simpan pinjam,santai,12.0,,,,,,,,,2.0,,False,24x7,tower,False,False,True
+REQ-00560,train,dev_ci,agensi digital,singkat,,,,,,,,,10.0,,45000000.0,True,24x7,tower,,True,False
+REQ-00561,train,virtualization,ISP lokal,formal,,,15.0,,,,,,,,150000000.0,False,standar,,,False,False
+REQ-00562,train,database_erp,minimarket berjaringan,santai,150.0,,,,,,,,,0.5,55000000.0,False,standar,rack,True,False,True
+REQ-00563,test,cctv_nvr,mall kecil,santai,,,,48.0,7.0,,,,,,85000000.0,False,standar,rack,True,False,False
+REQ-00564,train,database_erp,minimarket berjaringan,santai,100.0,,,,,,,,,2.0,,False,24x7,tower,,True,False
+REQ-00565,train,virtualization,software house,santai,,,10.0,,,,,,,,110000000.0,False,standar,tower,,True,False
+REQ-00566,train,web_hosting,media berita lokal,santai,,1000.0,,,,,,,,2.0,120000000.0,True,24x7,,,False,False
+REQ-00567,train,dev_ci,tim IT internal bank,formal,,,,,,,,,15.0,,110000000.0,True,standar,rack,True,False,False
+REQ-00568,val,ad_email,kantor hukum,formal,300.0,,,,,,,,,,70000000.0,False,standar,,,False,False
+REQ-00569,train,game_server,kreator konten,santai,,,,,,,,100.0,,,,False,24x7,,,False,False
+REQ-00570,train,dev_ci,agensi digital,singkat,,,,,,,,,30.0,,210000000.0,False,standar,tower,False,True,False
+REQ-00571,train,database_erp,hotel,formal,5.0,,,,,,,,,0.5,45000000.0,False,standar,,False,False,False
+REQ-00572,train,file_server,perusahaan kontraktor,santai,20.0,,,,,,,,,4.0,30000000.0,False,standar,,True,False,False
+REQ-00573,train,database_erp,pabrik garmen,santai,8.0,,,,,,,,,2.0,55000000.0,False,24x7,,True,False,False
+REQ-00574,train,file_server,kantor notaris,formal,50.0,,,,,,,,,60.0,,False,standar,rack,True,False,False
+REQ-00575,train,cctv_nvr,hotel,santai,,,,16.0,7.0,,,,,,90000000.0,False,24x7,,,False,False
+REQ-00576,test,di_luar_cakupan,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00577,test,file_server,kantor konsultan pajak,singkat,200.0,,,,,,,,,10.0,35000000.0,False,standar,,,False,False
+REQ-00578,train,game_server,sekolah (ekskul),singkat,,,,,,,,50.0,,,35000000.0,False,24x7,,,False,True
+REQ-00579,val,di_luar_cakupan,perorangan,singkat,,,,,,,,,,,,False,standar,,,False,False
+REQ-00580,val,ai_ml,kampus,santai,,,,,,7.0,inferensi,,,,105000000.0,False,standar,tower,,True,False
+REQ-00581,test,backup_server,perusahaan logistik,singkat,,,,,,,,,,20.0,85000000.0,True,standar,,,False,False
+REQ-00582,test,cctv_nvr,mall kecil,formal,,,,48.0,60.0,,,,,,,False,24x7,,True,False,False
+REQ-00583,val,file_server,perusahaan kontraktor,santai,150.0,,,,,,,,,20.0,75000000.0,False,standar,,,False,False
+REQ-00584,train,file_server,kantor konsultan pajak,singkat,60.0,,,,,,,,,1.0,85000000.0,False,standar,,,False,False
+REQ-00585,train,database_erp,distributor sembako,santai,10.0,,,,,,,,,2.0,,False,24x7,tower,,True,False
+REQ-00586,train,ai_ml,perusahaan fintech,formal,,,,,,32.0,fine_tuning,,,,120000000.0,False,standar,,False,False,True
+REQ-00587,train,web_hosting,travel umroh,formal,,5000.0,,,,,,,,0.5,27000000.0,False,24x7,tower,False,True,True
+REQ-00588,train,game_server,sekolah (ekskul),formal,,,,,,,,50.0,,,35000000.0,False,24x7,,True,False,False
+REQ-00589,train,cctv_nvr,mall kecil,santai,,,,100.0,7.0,,,,,,,False,24x7,,True,False,False
+REQ-00590,train,file_server,kantor akuntan,santai,25.0,,,,,,,,,20.0,70000000.0,False,24x7,,True,False,False
+REQ-00591,train,cctv_nvr,pabrik,santai,,,,16.0,30.0,,,,,,65000000.0,False,24x7,,False,False,False
+REQ-00592,test,virtualization,perusahaan logistik,formal,,,12.0,,,,,,,,150000000.0,False,24x7,tower,False,True,False
+REQ-00593,train,web_hosting,agensi digital,singkat,,5000.0,,,,,,,,0.5,,False,24x7,,,False,False
+REQ-00594,train,cctv_nvr,hotel,santai,,,,16.0,7.0,,,,,,55000000.0,False,24x7,,False,False,True
+REQ-00595,train,cctv_nvr,perumahan cluster,singkat,,,,48.0,14.0,,,,,,,False,24x7,,True,False,True
+REQ-00596,train,web_hosting,toko online,formal,,500.0,,,,,,,,1.0,45000000.0,False,standar,,False,False,True
+REQ-00597,val,database_erp,koperasi simpan pinjam,formal,150.0,,,,,,,,,2.0,250000000.0,False,standar,rack,True,False,False
+REQ-00598,test,ad_email,perusahaan asuransi,formal,5.0,,,,,,,,,,,False,24x7,tower,,True,False
+REQ-00599,val,web_hosting,travel umroh,formal,,20000.0,,,,,,,,1.0,75000000.0,False,24x7,,,False,False
+REQ-00600,test,ad_email,kantor hukum,singkat,60.0,,,,,,,,,,65000000.0,False,24x7,,True,False,False
+REQ-00601,train,file_server,kantor notaris,formal,60.0,,,,,,,,,20.0,55000000.0,True,standar,,False,False,False
+REQ-00602,train,virtualization,software house,singkat,,,5.0,,,,,,,,85000000.0,False,24x7,,True,False,False
+REQ-00603,train,dev_ci,tim IT internal bank,formal,,,,,,,,,10.0,,40000000.0,False,standar,tower,False,False,False
+REQ-00604,train,game_server,komunitas game,formal,,,,,,,,30.0,,,,False,24x7,,False,False,False
+REQ-00605,test,file_server,sekolah,singkat,150.0,,,,,,,,,40.0,,False,24x7,,False,False,False
+REQ-00606,test,file_server,kantor konsultan pajak,formal,200.0,,,,,,,,,16.0,,False,standar,,False,False,False
+REQ-00607,train,file_server,studio desain,santai,15.0,,,,,,,,,6.0,50000000.0,False,standar,,,False,False
+REQ-00608,train,cctv_nvr,perumahan cluster,formal,,,,100.0,14.0,,,,,,120000000.0,False,24x7,tower,,True,False
+REQ-00609,train,ad_email,perusahaan asuransi,singkat,100.0,,,,,,,,,,75000000.0,True,standar,,False,False,False
+REQ-00610,train,ad_email,pabrik,santai,8.0,,,,,,,,,,,False,24x7,,False,False,False
+REQ-00611,train,ad_email,perusahaan asuransi,formal,12.0,,,,,,,,,,45000000.0,False,standar,,,False,False
+REQ-00612,train,ad_email,pabrik,formal,200.0,,,,,,,,,,110000000.0,False,standar,,,False,False
+REQ-00613,train,database_erp,hotel,formal,50.0,,,,,,,,,2.0,65000000.0,False,24x7,,False,False,False
+REQ-00614,val,game_server,komunitas game,formal,,,,,,,,80.0,,,75000000.0,False,standar,,True,False,False
+REQ-00615,train,ai_ml,lab riset,singkat,,,,,,8.0,inferensi,,,,125000000.0,False,standar,,True,False,False
+REQ-00616,val,cctv_nvr,hotel,formal,,,,64.0,7.0,,,,,,45000000.0,False,24x7,,False,False,False
+REQ-00617,train,backup_server,rumah sakit,santai,,,,,,,,,,50.0,90000000.0,True,24x7,tower,,False,True
+REQ-00618,val,web_hosting,toko online,formal,,100000.0,,,,,,,,0.5,180000000.0,False,24x7,,False,False,False
+REQ-00619,train,dev_ci,tim IT internal bank,formal,,,,,,,,,30.0,,280000000.0,False,standar,,True,False,False
+REQ-00620,train,backup_server,kantor akuntan,santai,,,,,,,,,,4.0,60000000.0,False,24x7,,True,False,False
+REQ-00621,train,virtualization,software house,formal,,,15.0,,,,,,,,140000000.0,True,24x7,,True,False,False
+REQ-00622,train,virtualization,perusahaan logistik,formal,,,10.0,,,,,,,,70000000.0,True,24x7,tower,,False,False
+REQ-00623,train,perlu_klarifikasi,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00624,train,backup_server,kantor akuntan,santai,,,,,,,,,,12.0,40000000.0,False,standar,,True,False,False
+REQ-00625,train,file_server,sekolah,formal,300.0,,,,,,,,,6.0,,False,standar,,False,False,False
+REQ-00626,train,web_hosting,media berita lokal,santai,,2000.0,,,,,,,,1.0,50000000.0,False,24x7,,,False,True
+REQ-00627,val,ai_ml,kampus,formal,,,,,,32.0,inferensi,,,,210000000.0,False,standar,,True,False,False
+REQ-00628,test,ai_ml,perusahaan fintech,santai,,,,,,14.0,inferensi,,,,55000000.0,True,standar,,True,False,True
+REQ-00629,test,perlu_klarifikasi,UMKM,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00630,train,backup_server,kantor akuntan,formal,,,,,,,,,,50.0,150000000.0,False,24x7,,False,False,False
+REQ-00631,train,file_server,kantor notaris,santai,5.0,,,,,,,,,60.0,,False,24x7,,True,False,False
+REQ-00632,val,game_server,kreator konten,formal,,,,,,,,100.0,,,40000000.0,False,standar,,True,False,False
+REQ-00633,train,ad_email,sekolah,santai,200.0,,,,,,,,,,50000000.0,False,24x7,,False,False,False
+REQ-00634,val,game_server,sekolah (ekskul),santai,,,,,,,,100.0,,,65000000.0,False,standar,,,False,False
+REQ-00635,val,virtualization,perusahaan logistik,santai,,,3.0,,,,,,,,80000000.0,False,standar,,,False,False
+REQ-00636,train,ai_ml,lab riset,santai,,,,,,14.0,fine_tuning,,,,115000000.0,True,24x7,,,False,False
+REQ-00637,train,cctv_nvr,gudang,santai,,,,8.0,30.0,,,,,,100000000.0,True,24x7,,,False,False
+REQ-00638,val,cctv_nvr,perumahan cluster,formal,,,,64.0,30.0,,,,,,,False,24x7,tower,,False,False
+REQ-00639,train,file_server,perusahaan kontraktor,santai,10.0,,,,,,,,,6.0,90000000.0,False,24x7,,True,False,False
+REQ-00640,train,ai_ml,kampus,santai,,,,,,7.0,inferensi,,,,65000000.0,False,standar,,,False,False
+REQ-00641,train,web_hosting,travel umroh,formal,,50000.0,,,,,,,,1.0,150000000.0,False,standar,tower,False,False,False
+REQ-00642,train,dev_ci,startup,santai,,,,,,,,,10.0,,95000000.0,True,standar,,True,False,False
+REQ-00643,train,ad_email,perusahaan asuransi,formal,30.0,,,,,,,,,,30000000.0,False,standar,,,False,False
+REQ-00644,train,cctv_nvr,hotel,santai,,,,16.0,7.0,,,,,,50000000.0,False,24x7,,True,False,False
+REQ-00645,train,perlu_klarifikasi,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00646,train,virtualization,ISP lokal,formal,,,5.0,,,,,,,,50000000.0,False,standar,,,False,False
+REQ-00647,val,file_server,studio desain,singkat,20.0,,,,,,,,,6.0,90000000.0,False,24x7,,,False,False
+REQ-00648,test,cctv_nvr,mall kecil,formal,,,,16.0,14.0,,,,,,75000000.0,False,standar,,False,False,False
+REQ-00649,train,game_server,komunitas game,formal,,,,,,,,30.0,,,,False,24x7,,False,False,False
+REQ-00650,train,cctv_nvr,hotel,formal,,,,32.0,14.0,,,,,,100000000.0,False,24x7,,True,False,False
+REQ-00651,train,file_server,UMKM percetakan,santai,10.0,,,,,,,,,10.0,35000000.0,True,24x7,,,False,False
+REQ-00652,test,ai_ml,startup AI,santai,,,,,,70.0,fine_tuning,,,,360000000.0,False,24x7,,False,False,False
+REQ-00653,train,game_server,kreator konten,formal,,,,,,,,10.0,,,50000000.0,False,24x7,,True,False,False
+REQ-00654,train,cctv_nvr,hotel,formal,,,,24.0,30.0,,,,,,125000000.0,False,24x7,,False,False,False
+REQ-00655,train,cctv_nvr,mall kecil,santai,,,,64.0,30.0,,,,,,170000000.0,False,24x7,,False,False,False
+REQ-00656,train,web_hosting,sekolah,singkat,,100000.0,,,,,,,,2.0,,False,standar,rack,True,False,False
+REQ-00657,train,cctv_nvr,mall kecil,singkat,,,,8.0,7.0,,,,,,45000000.0,False,standar,,False,False,False
+REQ-00658,val,cctv_nvr,perumahan cluster,formal,,,,32.0,7.0,,,,,,,False,24x7,,,False,False
+REQ-00659,train,web_hosting,travel umroh,formal,,1000.0,,,,,,,,2.0,,False,standar,,False,False,False
+REQ-00660,train,cctv_nvr,perumahan cluster,santai,,,,64.0,7.0,,,,,,60000000.0,False,24x7,tower,,True,False
+REQ-00661,val,database_erp,klinik,formal,300.0,,,,,,,,,4.0,,False,24x7,tower,False,False,False
+REQ-00662,train,perlu_klarifikasi,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00663,train,ad_email,kantor pemerintah daerah,formal,75.0,,,,,,,,,,105000000.0,False,24x7,rack,True,False,False
+REQ-00664,train,virtualization,kampus,santai,,,40.0,,,,,,,,360000000.0,False,24x7,tower,,True,True
+REQ-00665,train,ai_ml,perusahaan fintech,formal,,,,,,7.0,inferensi,,,,40000000.0,False,standar,tower,False,False,False
+REQ-00666,train,virtualization,ISP lokal,formal,,,8.0,,,,,,,,140000000.0,False,24x7,,,False,False
+REQ-00667,val,perlu_klarifikasi,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00668,val,file_server,perusahaan kontraktor,santai,10.0,,,,,,,,,4.0,60000000.0,True,24x7,,False,False,True
+REQ-00669,train,backup_server,rumah sakit,formal,,,,,,,,,,12.0,70000000.0,False,standar,,False,False,False
+REQ-00670,train,game_server,komunitas game,santai,,,,,,,,100.0,,,80000000.0,False,24x7,,False,False,False
+REQ-00671,train,database_erp,pabrik garmen,singkat,40.0,,,,,,,,,4.0,35000000.0,False,standar,,,False,True
+REQ-00672,train,file_server,perusahaan kontraktor,santai,25.0,,,,,,,,,2.0,80000000.0,False,standar,,True,False,False
+REQ-00673,train,virtualization,bank perkreditan rakyat,formal,,,40.0,,,,,,,,280000000.0,False,24x7,tower,False,False,False
+REQ-00674,train,backup_server,kampus,santai,,,,,,,,,,4.0,50000000.0,False,standar,,False,False,False
+REQ-00675,val,dev_ci,agensi digital,santai,,,,,,,,,5.0,,75000000.0,False,standar,,,False,False
+REQ-00676,val,ad_email,perusahaan asuransi,santai,50.0,,,,,,,,,,60000000.0,False,standar,,,False,False
+REQ-00677,test,web_hosting,toko online,formal,,10000.0,,,,,,,,1.0,50000000.0,False,24x7,,,False,False
+REQ-00678,val,ad_email,kantor pemerintah daerah,singkat,10.0,,,,,,,,,,,False,standar,,,False,True
+REQ-00679,train,cctv_nvr,perumahan cluster,formal,,,,100.0,7.0,,,,,,145000000.0,False,24x7,,False,False,False
+REQ-00680,train,ad_email,pabrik,santai,12.0,,,,,,,,,,60000000.0,False,24x7,,True,False,False
+REQ-00681,train,file_server,perusahaan kontraktor,formal,100.0,,,,,,,,,60.0,170000000.0,False,24x7,,,False,False
+REQ-00682,train,database_erp,rumah sakit,formal,100.0,,,,,,,,,0.5,,False,standar,rack,True,False,False
+REQ-00683,train,ai_ml,perusahaan fintech,santai,,,,,,7.0,fine_tuning,,,,140000000.0,False,standar,,True,False,False
+REQ-00684,train,file_server,kantor notaris,santai,60.0,,,,,,,,,20.0,45000000.0,False,standar,,,False,False
+REQ-00685,val,file_server,UMKM percetakan,santai,50.0,,,,,,,,,4.0,50000000.0,False,standar,tower,,False,False
+REQ-00686,train,ai_ml,software house,formal,,,,,,32.0,inferensi,,,,100000000.0,False,standar,,,False,True
+REQ-00687,train,backup_server,kantor akuntan,santai,,,,,,,,,,50.0,75000000.0,False,standar,,True,False,False
+REQ-00688,train,dev_ci,tim IT internal bank,santai,,,,,,,,,5.0,,35000000.0,False,standar,,False,False,False
+REQ-00689,train,virtualization,kantor pemerintah daerah,singkat,,,3.0,,,,,,,,50000000.0,False,24x7,,True,False,False
+REQ-00690,train,dev_ci,agensi digital,singkat,,,,,,,,,3.0,,55000000.0,False,standar,rack,True,False,False
+REQ-00691,train,database_erp,klinik,formal,50.0,,,,,,,,,4.0,,False,24x7,,True,False,False
+REQ-00692,train,ad_email,sekolah,formal,10.0,,,,,,,,,,40000000.0,True,standar,,False,False,False
+REQ-00693,val,backup_server,rumah sakit,formal,,,,,,,,,,12.0,35000000.0,False,standar,rack,True,False,True
+REQ-00694,val,file_server,UMKM percetakan,formal,100.0,,,,,,,,,8.0,90000000.0,False,24x7,rack,True,False,False
+REQ-00695,train,ad_email,kantor hukum,formal,10.0,,,,,,,,,,,False,standar,,False,False,True
+REQ-00696,train,database_erp,koperasi simpan pinjam,santai,300.0,,,,,,,,,4.0,490000000.0,False,24x7,,False,False,False
+REQ-00697,train,database_erp,koperasi simpan pinjam,formal,100.0,,,,,,,,,1.0,75000000.0,False,24x7,,False,False,True
+REQ-00698,test,database_erp,klinik,formal,8.0,,,,,,,,,1.0,70000000.0,False,standar,,,False,False
+REQ-00699,test,web_hosting,toko online,santai,,1000.0,,,,,,,,1.0,115000000.0,True,24x7,,True,False,False
+REQ-00700,train,dev_ci,tim IT internal bank,formal,,,,,,,,,5.0,,45000000.0,True,24x7,,,False,False
+REQ-00701,train,cctv_nvr,SPBU,singkat,,,,32.0,30.0,,,,,,65000000.0,False,standar,,True,False,False
+REQ-00702,train,ad_email,pabrik,santai,20.0,,,,,,,,,,20000000.0,False,standar,tower,False,True,True
+REQ-00703,test,ad_email,kantor pemerintah daerah,santai,25.0,,,,,,,,,,,False,24x7,tower,,True,True
+REQ-00704,train,file_server,studio desain,singkat,60.0,,,,,,,,,10.0,100000000.0,True,standar,,True,False,False
+REQ-00705,train,cctv_nvr,mall kecil,formal,,,,24.0,60.0,,,,,,110000000.0,False,24x7,tower,,False,False
+REQ-00706,test,ad_email,perusahaan asuransi,formal,40.0,,,,,,,,,,27000000.0,False,24x7,tower,False,False,True
+REQ-00707,train,ad_email,kantor pemerintah daerah,formal,12.0,,,,,,,,,,40000000.0,False,standar,,False,False,False
+REQ-00708,train,dev_ci,tim IT internal bank,formal,,,,,,,,,20.0,,85000000.0,False,standar,tower,,False,False
+REQ-00709,train,ad_email,perusahaan asuransi,formal,10.0,,,,,,,,,,20000000.0,False,standar,,,False,False
+REQ-00710,train,dev_ci,agensi digital,santai,,,,,,,,,15.0,,40000000.0,False,standar,tower,,False,True
+REQ-00711,train,virtualization,ISP lokal,formal,,,6.0,,,,,,,,45000000.0,False,24x7,,,False,False
+REQ-00712,train,file_server,sekolah,formal,200.0,,,,,,,,,4.0,29000000.0,False,standar,,True,False,True
+REQ-00713,train,file_server,UMKM percetakan,formal,8.0,,,,,,,,,1.0,30000000.0,False,24x7,tower,,True,True
+REQ-00714,train,dev_ci,startup,singkat,,,,,,,,,8.0,,60000000.0,False,standar,,,False,False
+REQ-00715,test,dev_ci,startup,formal,,,,,,,,,10.0,,95000000.0,False,standar,,True,False,False
+REQ-00716,train,cctv_nvr,SPBU,santai,,,,8.0,14.0,,,,,,75000000.0,False,24x7,,,False,False
+REQ-00717,train,web_hosting,travel umroh,formal,,100000.0,,,,,,,,1.0,260000000.0,True,24x7,,,False,False
+REQ-00718,val,backup_server,perusahaan logistik,formal,,,,,,,,,,4.0,50000000.0,False,standar,tower,,False,False
+REQ-00719,train,cctv_nvr,gudang,santai,,,,8.0,30.0,,,,,,65000000.0,False,24x7,,,False,False
+REQ-00720,train,ad_email,kantor pemerintah daerah,santai,60.0,,,,,,,,,,50000000.0,False,24x7,,,False,False
+REQ-00721,train,dev_ci,tim IT internal bank,santai,,,,,,,,,10.0,,50000000.0,True,standar,,,False,False
+REQ-00722,train,database_erp,klinik,formal,50.0,,,,,,,,,4.0,70000000.0,True,24x7,tower,False,False,False
+REQ-00723,train,backup_server,perusahaan logistik,santai,,,,,,,,,,100.0,,False,standar,tower,False,True,False
+REQ-00724,train,file_server,UMKM percetakan,singkat,300.0,,,,,,,,,4.0,60000000.0,False,standar,tower,,True,False
+REQ-00725,train,virtualization,ISP lokal,santai,,,8.0,,,,,,,,,False,standar,,,False,True
+REQ-00726,test,file_server,kantor akuntan,santai,40.0,,,,,,,,,60.0,115000000.0,False,standar,,,False,False
+REQ-00727,train,web_hosting,sekolah,formal,,500.0,,,,,,,,0.5,70000000.0,False,24x7,,False,False,False
+REQ-00728,train,ad_email,sekolah,formal,200.0,,,,,,,,,,,False,24x7,tower,,True,False
+REQ-00729,test,cctv_nvr,sekolah,formal,,,,24.0,60.0,,,,,,110000000.0,False,24x7,,,False,False
+REQ-00730,test,file_server,kantor konsultan pajak,formal,5.0,,,,,,,,,6.0,65000000.0,False,standar,,True,False,False
+REQ-00731,train,backup_server,software house,formal,,,,,,,,,,100.0,65000000.0,False,standar,tower,,False,True
+REQ-00732,train,file_server,sekolah,santai,150.0,,,,,,,,,30.0,90000000.0,True,standar,,,False,False
+REQ-00733,train,virtualization,perusahaan logistik,formal,,,30.0,,,,,,,,360000000.0,True,24x7,,False,False,False
+REQ-00734,train,backup_server,kantor akuntan,singkat,,,,,,,,,,12.0,35000000.0,False,standar,,,False,True
+REQ-00735,val,di_luar_cakupan,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00736,test,virtualization,bank perkreditan rakyat,formal,,,3.0,,,,,,,,,False,24x7,,True,False,True
+REQ-00737,train,di_luar_cakupan,perorangan,formal,,,,,,,,,,,20000000.0,False,standar,,,False,False
+REQ-00738,train,ai_ml,perusahaan fintech,santai,,,,,,70.0,fine_tuning,,,,780000000.0,False,standar,,,False,False
+REQ-00739,train,ai_ml,lab riset,formal,,,,,,32.0,inferensi,,,,80000000.0,False,24x7,,True,False,True
+REQ-00740,train,file_server,kantor notaris,formal,50.0,,,,,,,,,8.0,65000000.0,False,standar,tower,,False,False
+REQ-00741,train,dev_ci,software house,santai,,,,,,,,,8.0,,90000000.0,False,standar,tower,False,True,False
+REQ-00742,test,database_erp,minimarket berjaringan,formal,12.0,,,,,,,,,4.0,100000000.0,False,24x7,,True,False,False
+REQ-00743,train,cctv_nvr,gudang,singkat,,,,64.0,30.0,,,,,,210000000.0,True,24x7,rack,True,False,False
+REQ-00744,train,game_server,komunitas game,formal,,,,,,,,10.0,,,75000000.0,False,24x7,,,False,False
+REQ-00745,train,database_erp,distributor sembako,formal,300.0,,,,,,,,,4.0,,False,standar,,False,False,False
+REQ-00746,train,web_hosting,toko online,formal,,5000.0,,,,,,,,2.0,,False,24x7,,,False,False
+REQ-00747,train,web_hosting,agensi digital,formal,,2000.0,,,,,,,,0.5,,False,24x7,tower,,True,False
+REQ-00748,train,file_server,kantor notaris,formal,100.0,,,,,,,,,8.0,65000000.0,False,standar,,True,False,False
+REQ-00749,val,file_server,sekolah,santai,30.0,,,,,,,,,6.0,45000000.0,False,24x7,,True,False,True
+REQ-00750,test,virtualization,kampus,santai,,,12.0,,,,,,,,115000000.0,False,24x7,,,False,False
+REQ-00751,train,ad_email,sekolah,formal,20.0,,,,,,,,,,55000000.0,False,standar,,True,False,False
+REQ-00752,val,virtualization,ISP lokal,santai,,,3.0,,,,,,,,90000000.0,False,standar,,True,False,False
+REQ-00753,train,file_server,studio desain,formal,200.0,,,,,,,,,60.0,90000000.0,False,standar,,True,False,False
+REQ-00754,train,cctv_nvr,sekolah,santai,,,,24.0,60.0,,,,,,75000000.0,False,24x7,,True,False,False
+REQ-00755,test,database_erp,hotel,formal,10.0,,,,,,,,,0.5,60000000.0,True,24x7,,False,False,False
+REQ-00756,train,backup_server,perusahaan logistik,formal,,,,,,,,,,100.0,260000000.0,False,standar,rack,True,False,False
+REQ-00757,val,cctv_nvr,sekolah,formal,,,,64.0,14.0,,,,,,140000000.0,True,24x7,tower,False,False,False
+REQ-00758,train,cctv_nvr,sekolah,santai,,,,64.0,60.0,,,,,,140000000.0,False,24x7,,True,False,False
+REQ-00759,val,database_erp,pabrik garmen,santai,12.0,,,,,,,,,4.0,105000000.0,False,24x7,,,False,False
+REQ-00760,train,ai_ml,kampus,formal,,,,,,32.0,inferensi,,,,75000000.0,False,standar,,True,False,False
+REQ-00761,train,web_hosting,travel umroh,formal,,100000.0,,,,,,,,2.0,270000000.0,False,24x7,,,False,False
+REQ-00762,test,backup_server,software house,formal,,,,,,,,,,20.0,,False,standar,tower,,False,False
+REQ-00763,test,cctv_nvr,pabrik,formal,,,,48.0,60.0,,,,,,,False,24x7,,,False,False
+REQ-00764,test,file_server,perusahaan kontraktor,santai,5.0,,,,,,,,,6.0,55000000.0,False,standar,,False,False,False
+REQ-00765,test,backup_server,rumah sakit,singkat,,,,,,,,,,4.0,35000000.0,False,standar,,True,False,True
+REQ-00766,train,virtualization,bank perkreditan rakyat,santai,,,30.0,,,,,,,,410000000.0,False,24x7,,,False,False
+REQ-00767,train,database_erp,klinik,santai,15.0,,,,,,,,,0.5,35000000.0,False,24x7,tower,,True,False
+REQ-00768,train,file_server,kantor konsultan pajak,formal,100.0,,,,,,,,,20.0,50000000.0,False,standar,,True,False,False
+REQ-00769,val,database_erp,minimarket berjaringan,santai,300.0,,,,,,,,,2.0,160000000.0,False,24x7,,,False,False
+REQ-00770,train,virtualization,kantor pemerintah daerah,santai,,,8.0,,,,,,,,100000000.0,False,standar,,,False,False
+REQ-00771,val,database_erp,hotel,formal,25.0,,,,,,,,,1.0,40000000.0,False,24x7,,,False,False
+REQ-00772,test,virtualization,software house,singkat,,,20.0,,,,,,,,150000000.0,False,standar,,True,False,False
+REQ-00773,train,database_erp,minimarket berjaringan,formal,25.0,,,,,,,,,4.0,80000000.0,False,24x7,rack,True,False,False
+REQ-00774,train,dev_ci,software house,santai,,,,,,,,,5.0,,35000000.0,False,standar,,,False,False
+REQ-00775,train,dev_ci,software house,santai,,,,,,,,,8.0,,50000000.0,False,standar,,True,False,False
+REQ-00776,test,cctv_nvr,pabrik,formal,,,,48.0,7.0,,,,,,50000000.0,False,24x7,,,False,False
+REQ-00777,train,dev_ci,tim IT internal bank,santai,,,,,,,,,3.0,,75000000.0,True,standar,,True,False,False
+REQ-00778,train,ai_ml,kampus,formal,,,,,,70.0,fine_tuning,,,,,False,standar,tower,False,False,False
+REQ-00779,train,game_server,sekolah (ekskul),formal,,,,,,,,50.0,,,,False,24x7,,False,False,False
+REQ-00780,train,ad_email,kantor pemerintah daerah,formal,75.0,,,,,,,,,,35000000.0,False,24x7,,,False,True
+REQ-00781,train,cctv_nvr,hotel,santai,,,,32.0,14.0,,,,,,70000000.0,False,24x7,,,False,False
+REQ-00782,train,virtualization,software house,formal,,,10.0,,,,,,,,95000000.0,False,24x7,,True,False,False
+REQ-00783,train,dev_ci,software house,formal,,,,,,,,,20.0,,135000000.0,True,standar,rack,True,False,False
+REQ-00784,train,backup_server,rumah sakit,formal,,,,,,,,,,8.0,70000000.0,False,24x7,rack,True,False,False
+REQ-00785,val,game_server,warnet esports,formal,,,,,,,,10.0,,,24000000.0,True,standar,,,False,False
+REQ-00786,train,web_hosting,toko online,formal,,5000.0,,,,,,,,2.0,80000000.0,False,24x7,tower,,True,False
+REQ-00787,val,virtualization,software house,formal,,,20.0,,,,,,,,140000000.0,False,standar,tower,False,False,False
+REQ-00788,train,file_server,kantor konsultan pajak,formal,200.0,,,,,,,,,60.0,85000000.0,False,standar,,True,False,False
+REQ-00789,train,game_server,warnet esports,singkat,,,,,,,,100.0,,,65000000.0,False,24x7,,,False,False
+REQ-00790,train,web_hosting,travel umroh,santai,,20000.0,,,,,,,,0.5,40000000.0,False,standar,,False,False,False
+REQ-00791,train,web_hosting,agensi digital,formal,,1000.0,,,,,,,,1.0,75000000.0,False,24x7,,,False,False
+REQ-00792,train,dev_ci,agensi digital,santai,,,,,,,,,5.0,,65000000.0,True,standar,,False,False,False
+REQ-00793,train,file_server,studio desain,santai,10.0,,,,,,,,,20.0,70000000.0,False,standar,,True,False,True
+REQ-00794,val,file_server,UMKM percetakan,santai,60.0,,,,,,,,,4.0,23000000.0,False,24x7,,True,False,True
+REQ-00795,train,database_erp,minimarket berjaringan,formal,8.0,,,,,,,,,4.0,105000000.0,False,24x7,,,False,False
+REQ-00796,test,cctv_nvr,mall kecil,singkat,,,,64.0,60.0,,,,,,195000000.0,False,24x7,,,False,False
+REQ-00797,train,database_erp,distributor sembako,singkat,60.0,,,,,,,,,0.5,110000000.0,False,24x7,,,False,False
+REQ-00798,train,perlu_klarifikasi,UMKM,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00799,val,file_server,UMKM percetakan,formal,12.0,,,,,,,,,1.0,70000000.0,False,standar,tower,,True,False
+REQ-00800,train,web_hosting,media berita lokal,santai,,2000.0,,,,,,,,1.0,,False,standar,,,False,False
+REQ-00801,train,virtualization,kampus,formal,,,8.0,,,,,,,,45000000.0,True,standar,tower,,True,False
+REQ-00802,train,file_server,perusahaan kontraktor,santai,12.0,,,,,,,,,10.0,,False,24x7,,False,False,True
+REQ-00803,train,dev_ci,tim IT internal bank,formal,,,,,,,,,5.0,,95000000.0,False,standar,rack,True,False,False
+REQ-00804,test,ai_ml,startup AI,santai,,,,,,8.0,fine_tuning,,,,95000000.0,True,24x7,tower,,True,False
+REQ-00805,train,ai_ml,studio animasi,santai,,,,,,70.0,inferensi,,,,290000000.0,False,standar,,,False,False
+REQ-00806,train,virtualization,kantor pemerintah daerah,santai,,,12.0,,,,,,,,200000000.0,True,24x7,,,False,False
+REQ-00807,train,backup_server,software house,santai,,,,,,,,,,50.0,,False,24x7,tower,,True,True
+REQ-00808,train,virtualization,kampus,formal,,,8.0,,,,,,,,,False,24x7,,,False,False
+REQ-00809,train,file_server,sekolah,formal,5.0,,,,,,,,,4.0,55000000.0,False,standar,tower,False,False,False
+REQ-00810,train,backup_server,kampus,formal,,,,,,,,,,80.0,135000000.0,False,standar,,,False,False
+REQ-00811,train,perlu_klarifikasi,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00812,val,dev_ci,startup,santai,,,,,,,,,3.0,,50000000.0,False,standar,tower,,False,False
+REQ-00813,train,dev_ci,agensi digital,santai,,,,,,,,,30.0,,150000000.0,False,standar,,True,False,False
+REQ-00814,train,ai_ml,studio animasi,formal,,,,,,14.0,inferensi,,,,45000000.0,False,standar,,True,False,False
+REQ-00815,val,file_server,perusahaan kontraktor,formal,20.0,,,,,,,,,20.0,95000000.0,False,standar,rack,True,False,False
+REQ-00816,train,ai_ml,lab riset,santai,,,,,,8.0,fine_tuning,,,,70000000.0,False,standar,tower,,False,False
+REQ-00817,train,file_server,kantor konsultan pajak,singkat,100.0,,,,,,,,,16.0,75000000.0,False,standar,tower,False,True,False
+REQ-00818,val,dev_ci,agensi digital,formal,,,,,,,,,15.0,,45000000.0,False,standar,,True,False,True
+REQ-00819,test,dev_ci,agensi digital,formal,,,,,,,,,10.0,,80000000.0,False,standar,,False,False,False
+REQ-00820,train,ad_email,sekolah,formal,30.0,,,,,,,,,,,False,24x7,,False,False,False
+REQ-00821,test,ai_ml,perusahaan fintech,santai,,,,,,32.0,inferensi,,,,195000000.0,False,standar,tower,,False,False
+REQ-00822,train,virtualization,kantor pemerintah daerah,santai,,,8.0,,,,,,,,100000000.0,False,standar,,True,False,False
+REQ-00823,val,perlu_klarifikasi,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00824,val,database_erp,koperasi simpan pinjam,santai,150.0,,,,,,,,,0.5,220000000.0,False,24x7,tower,,False,False
+REQ-00825,train,ai_ml,perusahaan fintech,singkat,,,,,,7.0,fine_tuning,,,,45000000.0,False,standar,tower,,True,True
+REQ-00826,train,virtualization,kantor pemerintah daerah,santai,,,15.0,,,,,,,,160000000.0,False,24x7,,,False,False
+REQ-00827,train,web_hosting,media berita lokal,formal,,10000.0,,,,,,,,0.5,55000000.0,False,24x7,,,False,False
+REQ-00828,train,backup_server,kampus,santai,,,,,,,,,,80.0,120000000.0,False,standar,,True,False,True
+REQ-00829,train,web_hosting,agensi digital,formal,,2000.0,,,,,,,,0.5,70000000.0,False,standar,,True,False,False
+REQ-00830,train,web_hosting,toko online,singkat,,1000.0,,,,,,,,2.0,65000000.0,False,24x7,,,False,False
+REQ-00831,train,backup_server,kampus,formal,,,,,,,,,,8.0,65000000.0,False,standar,,,False,False
+REQ-00832,test,cctv_nvr,perumahan cluster,santai,,,,16.0,14.0,,,,,,,False,24x7,rack,True,False,False
+REQ-00833,train,backup_server,perusahaan logistik,singkat,,,,,,,,,,4.0,50000000.0,False,24x7,,True,False,False
+REQ-00834,train,virtualization,kampus,singkat,,,6.0,,,,,,,,95000000.0,False,24x7,,False,False,False
+REQ-00835,train,database_erp,pabrik garmen,santai,12.0,,,,,,,,,1.0,40000000.0,False,24x7,,True,False,False
+REQ-00836,train,web_hosting,sekolah,formal,,5000.0,,,,,,,,1.0,70000000.0,False,24x7,,,False,False
+REQ-00837,train,ad_email,kantor hukum,santai,15.0,,,,,,,,,,30000000.0,False,standar,,,False,False
+REQ-00838,val,ai_ml,startup AI,formal,,,,,,32.0,inferensi,,,,190000000.0,True,standar,,True,False,False
+REQ-00839,train,ai_ml,software house,formal,,,,,,14.0,inferensi,,,,75000000.0,False,standar,,True,False,False
+REQ-00840,val,perlu_klarifikasi,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00841,train,ad_email,pabrik,santai,40.0,,,,,,,,,,,False,24x7,,True,False,False
+REQ-00842,test,game_server,warnet esports,santai,,,,,,,,100.0,,,75000000.0,False,24x7,,,False,False
+REQ-00843,train,cctv_nvr,hotel,formal,,,,100.0,60.0,,,,,,250000000.0,False,24x7,,False,False,False
+REQ-00844,train,web_hosting,agensi digital,santai,,20000.0,,,,,,,,2.0,65000000.0,False,standar,rack,True,False,False
+REQ-00845,test,database_erp,pabrik garmen,santai,300.0,,,,,,,,,1.0,360000000.0,False,24x7,,,False,False
+REQ-00846,train,backup_server,software house,singkat,,,,,,,,,,20.0,60000000.0,False,standar,,,False,False
+REQ-00847,train,ad_email,kantor pemerintah daerah,formal,12.0,,,,,,,,,,60000000.0,False,24x7,,,False,False
+REQ-00848,train,ai_ml,startup AI,santai,,,,,,70.0,fine_tuning,,,,,False,standar,tower,False,False,True
+REQ-00849,train,virtualization,bank perkreditan rakyat,formal,,,4.0,,,,,,,,70000000.0,False,24x7,,True,False,False
+REQ-00850,train,ad_email,perusahaan asuransi,formal,300.0,,,,,,,,,,70000000.0,False,24x7,,False,False,False
+REQ-00851,train,ad_email,sekolah,santai,20.0,,,,,,,,,,35000000.0,False,24x7,,False,False,False
+REQ-00852,train,file_server,sekolah,formal,40.0,,,,,,,,,30.0,90000000.0,False,standar,,False,False,False
+REQ-00853,train,database_erp,rumah sakit,singkat,5.0,,,,,,,,,1.0,55000000.0,False,standar,,True,False,False
+REQ-00854,train,cctv_nvr,pabrik,santai,,,,32.0,60.0,,,,,,95000000.0,False,24x7,tower,,True,False
+REQ-00855,train,cctv_nvr,pabrik,santai,,,,24.0,7.0,,,,,,80000000.0,False,24x7,rack,True,False,False
+REQ-00856,train,file_server,kantor akuntan,santai,30.0,,,,,,,,,20.0,35000000.0,False,standar,,,False,False
+REQ-00857,test,virtualization,bank perkreditan rakyat,formal,,,3.0,,,,,,,,45000000.0,False,24x7,,,False,True
+REQ-00858,test,web_hosting,agensi digital,singkat,,50000.0,,,,,,,,0.5,,False,24x7,,,False,False
+REQ-00859,test,web_hosting,agensi digital,santai,,1000.0,,,,,,,,1.0,35000000.0,False,standar,,False,False,False
+REQ-00860,train,cctv_nvr,hotel,santai,,,,8.0,60.0,,,,,,,False,24x7,,True,False,False
+REQ-00861,train,database_erp,hotel,formal,75.0,,,,,,,,,1.0,115000000.0,False,24x7,,True,False,False
+REQ-00862,val,virtualization,software house,santai,,,3.0,,,,,,,,,False,standar,tower,,True,False
+REQ-00863,train,ai_ml,startup AI,formal,,,,,,14.0,inferensi,,,,100000000.0,False,standar,tower,False,False,False
+REQ-00864,val,file_server,UMKM percetakan,santai,60.0,,,,,,,,,6.0,60000000.0,True,standar,,False,False,False
+REQ-00865,val,virtualization,kampus,formal,,,8.0,,,,,,,,95000000.0,False,24x7,,False,False,False
+REQ-00866,train,ai_ml,lab riset,formal,,,,,,8.0,inferensi,,,,80000000.0,True,standar,,,False,True
+REQ-00867,train,game_server,sekolah (ekskul),singkat,,,,,,,,100.0,,,55000000.0,True,standar,tower,,False,False
+REQ-00868,val,ai_ml,software house,santai,,,,,,70.0,inferensi,,,,,False,standar,,,False,False
+REQ-00869,train,cctv_nvr,gudang,formal,,,,32.0,7.0,,,,,,40000000.0,False,24x7,,False,False,False
+REQ-00870,test,game_server,kreator konten,formal,,,,,,,,100.0,,,100000000.0,True,24x7,,True,False,True
+REQ-00871,train,cctv_nvr,sekolah,formal,,,,8.0,30.0,,,,,,80000000.0,True,24x7,,,False,False
+REQ-00872,train,cctv_nvr,hotel,formal,,,,32.0,60.0,,,,,,160000000.0,False,24x7,rack,True,False,False
+REQ-00873,test,dev_ci,tim IT internal bank,singkat,,,,,,,,,20.0,,120000000.0,False,standar,rack,True,False,False
+REQ-00874,train,ad_email,kantor pemerintah daerah,formal,60.0,,,,,,,,,,60000000.0,True,standar,,False,False,False
+REQ-00875,train,backup_server,kampus,santai,,,,,,,,,,80.0,140000000.0,False,standar,,False,False,False
+REQ-00876,test,database_erp,pabrik garmen,formal,12.0,,,,,,,,,0.5,85000000.0,False,24x7,,,False,False
+REQ-00877,val,di_luar_cakupan,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00878,test,ai_ml,startup AI,formal,,,,,,8.0,inferensi,,,,80000000.0,True,standar,,False,False,False
+REQ-00879,train,ai_ml,lab riset,santai,,,,,,8.0,inferensi,,,,45000000.0,False,standar,,True,False,False
+REQ-00880,val,virtualization,perusahaan logistik,santai,,,40.0,,,,,,,,,False,standar,tower,False,False,False
+REQ-00881,test,game_server,komunitas game,santai,,,,,,,,100.0,,,40000000.0,False,24x7,,False,False,False
+REQ-00882,val,cctv_nvr,sekolah,formal,,,,48.0,30.0,,,,,,100000000.0,True,standar,,False,False,False
+REQ-00883,train,ai_ml,kampus,formal,,,,,,14.0,fine_tuning,,,,55000000.0,False,standar,,False,False,True
+REQ-00884,train,database_erp,koperasi simpan pinjam,santai,10.0,,,,,,,,,4.0,45000000.0,True,standar,,False,False,False
+REQ-00885,test,file_server,studio desain,singkat,300.0,,,,,,,,,10.0,85000000.0,False,24x7,rack,True,False,False
+REQ-00886,train,virtualization,bank perkreditan rakyat,santai,,,3.0,,,,,,,,35000000.0,False,standar,tower,,True,False
+REQ-00887,train,ad_email,kantor hukum,santai,25.0,,,,,,,,,,40000000.0,False,24x7,,False,False,False
+REQ-00888,train,database_erp,pabrik garmen,formal,300.0,,,,,,,,,4.0,280000000.0,False,24x7,,True,False,False
+REQ-00889,val,cctv_nvr,mall kecil,singkat,,,,48.0,30.0,,,,,,70000000.0,False,24x7,,,False,False
+REQ-00890,train,backup_server,perusahaan logistik,singkat,,,,,,,,,,20.0,85000000.0,True,standar,,,False,False
+REQ-00891,train,database_erp,klinik,formal,50.0,,,,,,,,,2.0,40000000.0,False,24x7,tower,,True,True
+REQ-00892,train,web_hosting,toko online,santai,,5000.0,,,,,,,,2.0,75000000.0,True,24x7,,,False,False
+REQ-00893,train,virtualization,perusahaan logistik,formal,,,30.0,,,,,,,,360000000.0,False,24x7,,False,False,False
+REQ-00894,train,backup_server,kantor akuntan,santai,,,,,,,,,,20.0,,False,standar,,,False,False
+REQ-00895,train,database_erp,rumah sakit,singkat,12.0,,,,,,,,,2.0,100000000.0,False,24x7,,True,False,False
+REQ-00896,val,file_server,kantor akuntan,santai,100.0,,,,,,,,,10.0,35000000.0,False,standar,tower,,True,False
+REQ-00897,test,database_erp,koperasi simpan pinjam,santai,100.0,,,,,,,,,2.0,,False,24x7,,False,False,True
+REQ-00898,train,perlu_klarifikasi,UMKM,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00899,train,perlu_klarifikasi,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00900,train,web_hosting,sekolah,santai,,10000.0,,,,,,,,1.0,,False,24x7,,False,False,False
+REQ-00901,train,ai_ml,studio animasi,santai,,,,,,32.0,inferensi,,,,120000000.0,False,standar,,,False,False
+REQ-00902,train,cctv_nvr,gudang,santai,,,,8.0,7.0,,,,,,55000000.0,True,standar,rack,True,False,False
+REQ-00903,train,ai_ml,perusahaan fintech,santai,,,,,,7.0,inferensi,,,,75000000.0,False,standar,,True,False,True
+REQ-00904,train,backup_server,software house,formal,,,,,,,,,,80.0,170000000.0,False,24x7,,,False,True
+REQ-00905,train,di_luar_cakupan,perorangan,formal,,,,,,,,,,,20000000.0,False,standar,,,False,False
+REQ-00906,train,di_luar_cakupan,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00907,test,file_server,sekolah,singkat,20.0,,,,,,,,,2.0,70000000.0,False,standar,,True,False,False
+REQ-00908,train,game_server,sekolah (ekskul),formal,,,,,,,,50.0,,,85000000.0,False,24x7,,,False,False
+REQ-00909,train,file_server,sekolah,santai,5.0,,,,,,,,,2.0,50000000.0,False,standar,,,False,False
+REQ-00910,test,dev_ci,startup,santai,,,,,,,,,5.0,,80000000.0,False,standar,rack,True,False,False
+REQ-00911,train,virtualization,bank perkreditan rakyat,formal,,,6.0,,,,,,,,,False,standar,tower,False,False,False
+REQ-00912,val,file_server,UMKM percetakan,santai,8.0,,,,,,,,,8.0,90000000.0,False,24x7,,False,False,False
+REQ-00913,train,game_server,sekolah (ekskul),singkat,,,,,,,,30.0,,,35000000.0,False,24x7,,False,False,False
+REQ-00914,train,database_erp,pabrik garmen,formal,300.0,,,,,,,,,0.5,360000000.0,False,24x7,,,False,True
+REQ-00915,test,ad_email,kantor pemerintah daerah,formal,25.0,,,,,,,,,,45000000.0,False,standar,tower,,True,False
+REQ-00916,train,file_server,studio desain,formal,20.0,,,,,,,,,2.0,60000000.0,True,standar,,,False,False
+REQ-00917,val,web_hosting,toko online,santai,,1000.0,,,,,,,,1.0,40000000.0,False,24x7,rack,True,False,True
+REQ-00918,test,database_erp,hotel,formal,40.0,,,,,,,,,0.5,100000000.0,False,24x7,,,False,False
+REQ-00919,train,perlu_klarifikasi,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-00920,test,ai_ml,lab riset,formal,,,,,,70.0,inferensi,,,,160000000.0,False,24x7,,False,False,False
+REQ-00921,test,ad_email,kantor hukum,singkat,300.0,,,,,,,,,,105000000.0,False,24x7,,False,False,False
+REQ-00922,train,backup_server,kantor akuntan,santai,,,,,,,,,,100.0,210000000.0,False,standar,rack,True,False,False
+REQ-00923,test,file_server,kantor konsultan pajak,formal,8.0,,,,,,,,,16.0,45000000.0,False,standar,,,False,False
+REQ-00924,train,file_server,kantor akuntan,formal,50.0,,,,,,,,,8.0,40000000.0,False,standar,,,False,False
+REQ-00925,val,cctv_nvr,sekolah,santai,,,,64.0,30.0,,,,,,150000000.0,True,standar,,True,False,False
+REQ-00926,val,file_server,studio desain,santai,40.0,,,,,,,,,4.0,60000000.0,False,24x7,tower,,False,False
+REQ-00927,test,backup_server,kampus,singkat,,,,,,,,,,12.0,,False,standar,tower,,True,False
+REQ-00928,train,ai_ml,lab riset,formal,,,,,,70.0,inferensi,,,,440000000.0,True,standar,,,False,False
+REQ-00929,train,ai_ml,kampus,formal,,,,,,70.0,inferensi,,,,175000000.0,False,24x7,,,False,False
+REQ-00930,train,database_erp,pabrik garmen,formal,30.0,,,,,,,,,1.0,,False,24x7,tower,,False,False
+REQ-00931,train,file_server,UMKM percetakan,santai,8.0,,,,,,,,,2.0,40000000.0,False,standar,,True,False,False
+REQ-00932,train,dev_ci,tim IT internal bank,formal,,,,,,,,,15.0,,100000000.0,False,standar,,False,False,False
+REQ-00933,train,virtualization,kantor pemerintah daerah,singkat,,,20.0,,,,,,,,,False,standar,rack,True,False,False
+REQ-00934,train,ad_email,pabrik,santai,200.0,,,,,,,,,,55000000.0,False,standar,,True,False,False
+REQ-00935,test,backup_server,software house,santai,,,,,,,,,,50.0,125000000.0,False,standar,tower,False,True,False
+REQ-00936,train,virtualization,perusahaan logistik,formal,,,40.0,,,,,,,,320000000.0,False,24x7,tower,,True,False
+REQ-00937,test,backup_server,software house,formal,,,,,,,,,,50.0,,False,standar,,True,False,False
+REQ-00938,train,virtualization,software house,santai,,,4.0,,,,,,,,55000000.0,True,24x7,,True,False,False
+REQ-00939,train,backup_server,perusahaan logistik,formal,,,,,,,,,,8.0,,False,24x7,,False,False,False
+REQ-00940,train,cctv_nvr,gudang,formal,,,,64.0,14.0,,,,,,60000000.0,False,24x7,,False,False,False
+REQ-00941,train,di_luar_cakupan,perorangan,singkat,,,,,,,,,,,,False,standar,,,False,False
+REQ-00942,train,file_server,studio desain,santai,15.0,,,,,,,,,6.0,35000000.0,False,24x7,tower,False,False,False
+REQ-00943,train,dev_ci,startup,formal,,,,,,,,,20.0,,130000000.0,True,standar,,False,False,False
+REQ-00944,test,virtualization,software house,formal,,,4.0,,,,,,,,70000000.0,False,24x7,tower,,False,False
+REQ-00945,train,web_hosting,media berita lokal,santai,,10000.0,,,,,,,,0.5,,False,24x7,,False,False,False
+REQ-00946,train,cctv_nvr,perumahan cluster,formal,,,,24.0,14.0,,,,,,65000000.0,False,24x7,,False,False,False
+REQ-00947,train,virtualization,bank perkreditan rakyat,singkat,,,6.0,,,,,,,,50000000.0,False,24x7,,True,False,False
+REQ-00948,train,virtualization,kantor pemerintah daerah,santai,,,10.0,,,,,,,,140000000.0,False,24x7,tower,,False,False
+REQ-00949,train,cctv_nvr,perumahan cluster,santai,,,,64.0,14.0,,,,,,130000000.0,False,24x7,,,False,False
+REQ-00950,train,ad_email,kantor hukum,santai,30.0,,,,,,,,,,35000000.0,False,24x7,,,False,False
+REQ-00951,val,web_hosting,agensi digital,santai,,20000.0,,,,,,,,0.5,65000000.0,False,standar,tower,False,True,False
+REQ-00952,train,file_server,UMKM percetakan,formal,25.0,,,,,,,,,1.0,55000000.0,False,24x7,tower,,False,False
+REQ-00953,train,file_server,kantor notaris,santai,25.0,,,,,,,,,16.0,60000000.0,False,standar,tower,,False,False
+REQ-00954,val,database_erp,klinik,formal,15.0,,,,,,,,,0.5,45000000.0,False,24x7,tower,,True,False
+REQ-00955,test,game_server,warnet esports,formal,,,,,,,,80.0,,,35000000.0,False,standar,tower,False,False,False
+REQ-00956,train,cctv_nvr,SPBU,santai,,,,100.0,60.0,,,,,,185000000.0,False,24x7,,True,False,False
+REQ-00957,train,database_erp,klinik,formal,60.0,,,,,,,,,0.5,55000000.0,False,24x7,,,False,False
+REQ-00958,train,ai_ml,startup AI,santai,,,,,,8.0,fine_tuning,,,,85000000.0,False,standar,,True,False,False
+REQ-00959,val,ad_email,kantor hukum,santai,60.0,,,,,,,,,,,False,24x7,,False,False,True
+REQ-00960,train,ad_email,pabrik,santai,20.0,,,,,,,,,,21000000.0,False,24x7,tower,False,False,True
+REQ-00961,train,dev_ci,agensi digital,formal,,,,,,,,,8.0,,40000000.0,False,24x7,tower,,True,False
+REQ-00962,train,file_server,kantor notaris,singkat,60.0,,,,,,,,,40.0,110000000.0,False,standar,,False,False,False
+REQ-00963,train,backup_server,perusahaan logistik,formal,,,,,,,,,,80.0,75000000.0,False,standar,rack,True,False,False
+REQ-00964,train,file_server,UMKM percetakan,formal,5.0,,,,,,,,,30.0,45000000.0,True,standar,,,False,True
+REQ-00965,val,ad_email,kantor pemerintah daerah,formal,40.0,,,,,,,,,,35000000.0,False,24x7,tower,False,False,True
+REQ-00966,train,game_server,komunitas game,singkat,,,,,,,,80.0,,,100000000.0,False,24x7,,,False,False
+REQ-00967,train,ai_ml,studio animasi,santai,,,,,,7.0,fine_tuning,,,,65000000.0,True,standar,,,False,False
+REQ-00968,train,ad_email,kantor hukum,santai,300.0,,,,,,,,,,70000000.0,False,24x7,,,False,False
+REQ-00969,test,cctv_nvr,pabrik,formal,,,,24.0,7.0,,,,,,40000000.0,False,24x7,,True,False,False
+REQ-00970,train,game_server,sekolah (ekskul),santai,,,,,,,,50.0,,,35000000.0,False,24x7,rack,True,False,False
+REQ-00971,val,file_server,UMKM percetakan,santai,150.0,,,,,,,,,40.0,95000000.0,False,standar,,True,False,True
+REQ-00972,train,cctv_nvr,perumahan cluster,formal,,,,8.0,14.0,,,,,,40000000.0,False,24x7,tower,,True,True
+REQ-00973,train,virtualization,perusahaan logistik,santai,,,4.0,,,,,,,,55000000.0,False,24x7,,True,False,False
+REQ-00974,test,dev_ci,startup,formal,,,,,,,,,20.0,,140000000.0,False,standar,,,False,False
+REQ-00975,train,virtualization,perusahaan logistik,formal,,,5.0,,,,,,,,75000000.0,True,24x7,,,False,False
+REQ-00976,train,file_server,kantor akuntan,formal,20.0,,,,,,,,,20.0,45000000.0,False,standar,,True,False,False
+REQ-00977,train,dev_ci,startup,formal,,,,,,,,,20.0,,185000000.0,False,24x7,tower,False,True,False
+REQ-00978,train,ai_ml,kampus,santai,,,,,,7.0,inferensi,,,,50000000.0,False,standar,,True,False,False
+REQ-00979,val,game_server,komunitas game,formal,,,,,,,,50.0,,,60000000.0,False,standar,tower,False,True,False
+REQ-00980,train,backup_server,software house,singkat,,,,,,,,,,4.0,,False,24x7,,,False,False
+REQ-00981,train,web_hosting,travel umroh,santai,,500.0,,,,,,,,0.5,50000000.0,False,standar,,False,False,False
+REQ-00982,train,file_server,UMKM percetakan,santai,60.0,,,,,,,,,2.0,,False,standar,,False,False,False
+REQ-00983,train,ad_email,sekolah,formal,100.0,,,,,,,,,,,False,24x7,,,False,False
+REQ-00984,train,cctv_nvr,mall kecil,santai,,,,8.0,30.0,,,,,,,False,24x7,,,False,False
+REQ-00985,train,ad_email,kantor hukum,santai,200.0,,,,,,,,,,45000000.0,False,24x7,,True,False,False
+REQ-00986,val,backup_server,software house,santai,,,,,,,,,,80.0,170000000.0,False,24x7,rack,True,False,False
+REQ-00987,train,backup_server,kantor akuntan,formal,,,,,,,,,,4.0,,False,standar,,,False,False
+REQ-00988,test,cctv_nvr,sekolah,santai,,,,32.0,30.0,,,,,,115000000.0,True,24x7,,False,False,False
+REQ-00989,train,web_hosting,agensi digital,santai,,2000.0,,,,,,,,2.0,55000000.0,False,standar,,,False,False
+REQ-00990,train,database_erp,koperasi simpan pinjam,formal,50.0,,,,,,,,,0.5,65000000.0,False,standar,,True,False,False
+REQ-00991,train,virtualization,kampus,santai,,,40.0,,,,,,,,190000000.0,False,24x7,,True,False,False
+REQ-00992,train,dev_ci,tim IT internal bank,santai,,,,,,,,,3.0,,80000000.0,True,standar,,False,False,False
+REQ-00993,train,ad_email,sekolah,santai,30.0,,,,,,,,,,50000000.0,False,24x7,,,False,False
+REQ-00994,train,dev_ci,tim IT internal bank,santai,,,,,,,,,20.0,,65000000.0,False,standar,tower,False,False,False
+REQ-00995,train,virtualization,software house,santai,,,8.0,,,,,,,,75000000.0,False,24x7,rack,True,False,True
+REQ-00996,train,database_erp,minimarket berjaringan,formal,8.0,,,,,,,,,0.5,60000000.0,True,24x7,,True,False,False
+REQ-00997,train,perlu_klarifikasi,perorangan,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-00998,train,database_erp,koperasi simpan pinjam,santai,60.0,,,,,,,,,4.0,80000000.0,True,standar,,,False,False
+REQ-00999,test,cctv_nvr,mall kecil,santai,,,,100.0,14.0,,,,,,130000000.0,False,standar,,False,False,False
+REQ-01000,val,game_server,warnet esports,formal,,,,,,,,10.0,,,50000000.0,True,standar,,,False,False
+REQ-01001,train,backup_server,kampus,santai,,,,,,,,,,12.0,50000000.0,False,standar,rack,True,False,False
+REQ-01002,val,ai_ml,lab riset,singkat,,,,,,70.0,inferensi,,,,70000000.0,False,standar,,,False,True
+REQ-01003,train,backup_server,kampus,formal,,,,,,,,,,50.0,170000000.0,False,standar,rack,True,False,False
+REQ-01004,test,ai_ml,software house,formal,,,,,,32.0,inferensi,,,,,False,standar,,,False,False
+REQ-01005,train,virtualization,kampus,singkat,,,5.0,,,,,,,,65000000.0,False,24x7,,,False,False
+REQ-01006,train,file_server,kantor akuntan,santai,12.0,,,,,,,,,30.0,,False,standar,,,False,False
+REQ-01007,train,web_hosting,sekolah,formal,,5000.0,,,,,,,,1.0,65000000.0,False,24x7,,,False,False
+REQ-01008,val,ad_email,kantor pemerintah daerah,formal,30.0,,,,,,,,,,30000000.0,False,24x7,tower,False,False,True
+REQ-01009,train,ad_email,kantor hukum,santai,150.0,,,,,,,,,,100000000.0,False,24x7,,False,False,False
+REQ-01010,val,file_server,kantor konsultan pajak,formal,8.0,,,,,,,,,60.0,55000000.0,False,standar,tower,,False,False
+REQ-01011,train,cctv_nvr,pabrik,santai,,,,64.0,30.0,,,,,,,False,24x7,,True,False,False
+REQ-01012,train,database_erp,koperasi simpan pinjam,formal,12.0,,,,,,,,,2.0,90000000.0,True,24x7,,True,False,False
+REQ-01013,train,ai_ml,kampus,formal,,,,,,70.0,inferensi,,,,190000000.0,False,24x7,,,False,True
+REQ-01014,train,backup_server,software house,santai,,,,,,,,,,12.0,80000000.0,False,standar,tower,,True,False
+REQ-01015,val,backup_server,kampus,formal,,,,,,,,,,50.0,80000000.0,False,standar,,,False,False
+REQ-01016,train,backup_server,rumah sakit,singkat,,,,,,,,,,12.0,35000000.0,False,standar,,,False,False
+REQ-01017,train,database_erp,hotel,singkat,30.0,,,,,,,,,1.0,100000000.0,True,24x7,,True,False,False
+REQ-01018,train,virtualization,kantor pemerintah daerah,santai,,,15.0,,,,,,,,80000000.0,False,standar,,False,False,False
+REQ-01019,train,game_server,komunitas game,santai,,,,,,,,80.0,,,50000000.0,False,standar,,False,False,False
+REQ-01020,train,web_hosting,media berita lokal,santai,,20000.0,,,,,,,,0.5,30000000.0,False,24x7,,,False,True
+REQ-01021,train,ad_email,sekolah,formal,40.0,,,,,,,,,,85000000.0,True,24x7,,False,False,False
+REQ-01022,train,database_erp,minimarket berjaringan,santai,300.0,,,,,,,,,4.0,220000000.0,False,24x7,tower,False,False,False
+REQ-01023,train,game_server,warnet esports,formal,,,,,,,,20.0,,,70000000.0,False,24x7,rack,True,False,False
+REQ-01024,train,backup_server,kampus,formal,,,,,,,,,,30.0,,False,24x7,tower,,True,False
+REQ-01025,test,dev_ci,startup,singkat,,,,,,,,,5.0,,,False,24x7,,,False,True
+REQ-01026,train,cctv_nvr,SPBU,santai,,,,8.0,7.0,,,,,,35000000.0,False,standar,,True,False,False
+REQ-01027,train,file_server,kantor konsultan pajak,santai,20.0,,,,,,,,,10.0,,False,standar,,,False,False
+REQ-01028,train,backup_server,kantor akuntan,santai,,,,,,,,,,12.0,60000000.0,False,standar,,False,False,False
+REQ-01029,test,virtualization,kantor pemerintah daerah,formal,,,30.0,,,,,,,,240000000.0,False,standar,,True,False,False
+REQ-01030,train,cctv_nvr,pabrik,santai,,,,16.0,7.0,,,,,,70000000.0,False,24x7,,,False,False
+REQ-01031,train,ad_email,kantor pemerintah daerah,formal,60.0,,,,,,,,,,40000000.0,False,24x7,tower,False,True,True
+REQ-01032,train,cctv_nvr,pabrik,santai,,,,24.0,7.0,,,,,,40000000.0,False,24x7,,,False,False
+REQ-01033,train,perlu_klarifikasi,UMKM,formal,,,,,,,,,,,,False,standar,,,False,False
+REQ-01034,train,cctv_nvr,hotel,singkat,,,,100.0,60.0,,,,,,,False,24x7,tower,,True,False
+REQ-01035,train,database_erp,minimarket berjaringan,formal,12.0,,,,,,,,,4.0,,False,standar,,False,False,False
+REQ-01036,train,cctv_nvr,hotel,santai,,,,64.0,60.0,,,,,,230000000.0,False,24x7,,False,False,False
+REQ-01037,val,ad_email,kantor hukum,santai,20.0,,,,,,,,,,35000000.0,False,24x7,,,False,False
+REQ-01038,val,dev_ci,software house,formal,,,,,,,,,3.0,,50000000.0,False,standar,,,False,False
+REQ-01039,val,dev_ci,agensi digital,santai,,,,,,,,,20.0,,90000000.0,False,standar,tower,False,True,False
+REQ-01040,train,virtualization,kantor pemerintah daerah,singkat,,,40.0,,,,,,,,,False,24x7,,,False,False
+REQ-01041,train,cctv_nvr,pabrik,santai,,,,48.0,14.0,,,,,,130000000.0,False,24x7,,,False,False
+REQ-01042,train,dev_ci,software house,formal,,,,,,,,,8.0,,60000000.0,False,standar,,False,False,False
+REQ-01043,train,cctv_nvr,hotel,santai,,,,16.0,7.0,,,,,,70000000.0,False,24x7,,True,False,False
+REQ-01044,val,web_hosting,agensi digital,formal,,20000.0,,,,,,,,1.0,60000000.0,False,24x7,tower,False,True,False
+REQ-01045,train,dev_ci,software house,singkat,,,,,,,,,30.0,,175000000.0,True,standar,,True,False,False
+REQ-01046,train,file_server,UMKM percetakan,formal,25.0,,,,,,,,,4.0,30000000.0,True,24x7,,True,False,False
+REQ-01047,train,database_erp,hotel,formal,200.0,,,,,,,,,0.5,35000000.0,False,standar,,,False,True
+REQ-01048,train,database_erp,koperasi simpan pinjam,santai,150.0,,,,,,,,,0.5,145000000.0,True,24x7,tower,,False,False
+REQ-01049,train,ai_ml,startup AI,singkat,,,,,,8.0,inferensi,,,,90000000.0,False,standar,tower,,False,False
+REQ-01050,train,virtualization,perusahaan logistik,formal,,,30.0,,,,,,,,370000000.0,True,24x7,,,False,False
+REQ-01051,train,web_hosting,media berita lokal,santai,,20000.0,,,,,,,,2.0,60000000.0,False,24x7,tower,False,True,False
+REQ-01052,train,cctv_nvr,hotel,singkat,,,,8.0,60.0,,,,,,85000000.0,False,24x7,,False,False,False
+REQ-01053,train,file_server,studio desain,formal,30.0,,,,,,,,,6.0,,False,24x7,rack,True,False,False
+REQ-01054,val,file_server,kantor konsultan pajak,santai,25.0,,,,,,,,,10.0,70000000.0,False,24x7,rack,True,False,False
+REQ-01055,train,virtualization,perusahaan logistik,formal,,,10.0,,,,,,,,115000000.0,False,24x7,tower,,True,False
+REQ-01056,train,dev_ci,startup,santai,,,,,,,,,5.0,,90000000.0,False,standar,,True,False,False
+REQ-01057,train,file_server,kantor konsultan pajak,formal,20.0,,,,,,,,,2.0,55000000.0,False,standar,,,False,False
+REQ-01058,val,backup_server,perusahaan logistik,formal,,,,,,,,,,100.0,200000000.0,False,standar,,False,False,False
+REQ-01059,val,backup_server,software house,santai,,,,,,,,,,20.0,65000000.0,False,standar,,,False,False
+REQ-01060,train,virtualization,ISP lokal,santai,,,12.0,,,,,,,,80000000.0,False,24x7,,False,False,True
+REQ-01061,val,ai_ml,kampus,santai,,,,,,7.0,inferensi,,,,70000000.0,False,standar,,True,False,False
+REQ-01062,test,backup_server,software house,formal,,,,,,,,,,80.0,50000000.0,False,standar,,,False,True
+REQ-01063,train,virtualization,ISP lokal,santai,,,30.0,,,,,,,,400000000.0,False,standar,,,False,False
+REQ-01064,train,virtualization,bank perkreditan rakyat,santai,,,6.0,,,,,,,,105000000.0,False,standar,,True,False,False
+REQ-01065,train,game_server,komunitas game,formal,,,,,,,,50.0,,,70000000.0,False,standar,,True,False,False
+REQ-01066,train,di_luar_cakupan,perorangan,santai,,,,,,,,,,,,False,standar,,,False,False
+REQ-01067,train,cctv_nvr,sekolah,singkat,,,,32.0,14.0,,,,,,75000000.0,True,24x7,tower,False,False,False
+REQ-01068,train,ai_ml,studio animasi,formal,,,,,,70.0,inferensi,,,,140000000.0,False,standar,,True,False,False
+REQ-01069,train,web_hosting,sekolah,formal,,2000.0,,,,,,,,0.5,,False,24x7,,True,False,False
+REQ-01070,train,web_hosting,agensi digital,santai,,20000.0,,,,,,,,2.0,90000000.0,False,standar,,,False,False
+REQ-01071,val,web_hosting,sekolah,singkat,,20000.0,,,,,,,,0.5,70000000.0,True,24x7,,,False,False
+REQ-01072,train,virtualization,perusahaan logistik,santai,,,20.0,,,,,,,,280000000.0,False,standar,,True,False,False
+REQ-01073,val,ai_ml,perusahaan fintech,singkat,,,,,,14.0,inferensi,,,,105000000.0,False,24x7,,,False,False
+REQ-01074,train,virtualization,kampus,formal,,,3.0,,,,,,,,30000000.0,False,24x7,tower,False,False,False
+REQ-01075,train,virtualization,software house,formal,,,12.0,,,,,,,,40000000.0,False,standar,rack,True,False,True
+REQ-01076,test,cctv_nvr,sekolah,formal,,,,16.0,14.0,,,,,,85000000.0,False,24x7,,False,False,False
+REQ-01077,train,backup_server,perusahaan logistik,formal,,,,,,,,,,4.0,28000000.0,False,standar,tower,,True,False
+REQ-01078,train,game_server,warnet esports,santai,,,,,,,,20.0,,,50000000.0,False,standar,,,False,False
+REQ-01079,train,virtualization,bank perkreditan rakyat,formal,,,10.0,,,,,,,,,False,24x7,,,False,False
+REQ-01080,train,cctv_nvr,mall kecil,formal,,,,64.0,30.0,,,,,,170000000.0,True,24x7,,,False,False
+REQ-01081,train,backup_server,kantor akuntan,santai,,,,,,,,,,12.0,,False,24x7,,,False,False
+REQ-01082,train,virtualization,software house,formal,,,15.0,,,,,,,,165000000.0,False,standar,,False,False,False
+REQ-01083,test,virtualization,bank perkreditan rakyat,santai,,,10.0,,,,,,,,70000000.0,False,standar,tower,False,True,True
+REQ-01084,train,file_server,kantor notaris,formal,12.0,,,,,,,,,60.0,80000000.0,True,24x7,,False,False,False
+REQ-01085,train,backup_server,rumah sakit,formal,,,,,,,,,,8.0,60000000.0,False,standar,,True,False,False
+REQ-01086,train,cctv_nvr,hotel,formal,,,,24.0,14.0,,,,,,40000000.0,False,24x7,,,False,False
+REQ-01087,test,ad_email,kantor hukum,santai,75.0,,,,,,,,,,60000000.0,False,24x7,,False,False,False
+REQ-01088,train,cctv_nvr,hotel,singkat,,,,64.0,14.0,,,,,,110000000.0,False,24x7,,False,False,False
+REQ-01089,val,database_erp,pabrik garmen,singkat,10.0,,,,,,,,,2.0,80000000.0,False,24x7,tower,False,False,False
+REQ-01090,train,virtualization,software house,santai,,,40.0,,,,,,,,460000000.0,False,24x7,,,False,False
+REQ-01091,train,cctv_nvr,pabrik,formal,,,,64.0,60.0,,,,,,85000000.0,False,standar,,False,False,True
+REQ-01092,val,virtualization,software house,santai,,,15.0,,,,,,,,210000000.0,False,standar,,False,False,False
+REQ-01093,train,virtualization,ISP lokal,formal,,,5.0,,,,,,,,50000000.0,False,24x7,,True,False,False
+REQ-01094,train,game_server,warnet esports,formal,,,,,,,,50.0,,,26000000.0,False,24x7,tower,,True,False
+REQ-01095,test,database_erp,koperasi simpan pinjam,santai,8.0,,,,,,,,,1.0,,False,standar,,False,False,False
+REQ-01096,test,virtualization,perusahaan logistik,santai,,,30.0,,,,,,,,220000000.0,False,24x7,,False,False,False
+REQ-01097,train,cctv_nvr,sekolah,formal,,,,32.0,60.0,,,,,,120000000.0,False,standar,tower,False,False,False
+REQ-01098,train,database_erp,rumah sakit,formal,15.0,,,,,,,,,2.0,50000000.0,True,standar,rack,True,False,False
+REQ-01099,train,cctv_nvr,pabrik,santai,,,,24.0,7.0,,,,,,21000000.0,False,24x7,tower,,True,True
+REQ-01100,test,web_hosting,media berita lokal,formal,,2000.0,,,,,,,,1.0,30000000.0,False,standar,tower,False,False,False
+REQ-01101,test,ad_email,kantor pemerintah daerah,formal,15.0,,,,,,,,,,23000000.0,False,standar,,,False,False
+REQ-01102,train,ai_ml,lab riset,santai,,,,,,32.0,inferensi,,,,140000000.0,False,standar,,True,False,False
+REQ-01103,val,dev_ci,startup,santai,,,,,,,,,10.0,,35000000.0,False,standar,,,False,True
+REQ-01104,train,database_erp,hotel,formal,50.0,,,,,,,,,0.5,115000000.0,False,24x7,,,False,False
+REQ-01105,train,cctv_nvr,mall kecil,formal,,,,24.0,30.0,,,,,,125000000.0,False,24x7,rack,True,False,False
+REQ-01106,train,file_server,studio desain,singkat,75.0,,,,,,,,,10.0,90000000.0,False,standar,tower,False,False,False
+REQ-01107,val,database_erp,rumah sakit,formal,12.0,,,,,,,,,4.0,130000000.0,False,24x7,,,False,False
+REQ-01108,val,cctv_nvr,mall kecil,formal,,,,24.0,60.0,,,,,,180000000.0,False,24x7,,False,False,False
+REQ-01109,test,database_erp,hotel,formal,200.0,,,,,,,,,0.5,,False,24x7,,False,False,False
+REQ-01110,test,file_server,perusahaan kontraktor,singkat,30.0,,,,,,,,,40.0,75000000.0,False,standar,,False,False,False
+REQ-01111,test,web_hosting,agensi digital,formal,,20000.0,,,,,,,,0.5,28000000.0,False,standar,,,False,True
+REQ-01112,train,file_server,kantor akuntan,formal,300.0,,,,,,,,,6.0,40000000.0,False,standar,,False,False,False
+REQ-01113,train,ad_email,pabrik,santai,150.0,,,,,,,,,,65000000.0,False,24x7,rack,True,False,False
+REQ-01114,train,ad_email,kantor hukum,santai,30.0,,,,,,,,,,,False,24x7,,False,False,False
+REQ-01115,test,file_server,kantor akuntan,santai,10.0,,,,,,,,,16.0,60000000.0,False,standar,,,False,False
+REQ-01116,train,dev_ci,tim IT internal bank,formal,,,,,,,,,15.0,,115000000.0,False,standar,,,False,False
+REQ-01117,train,web_hosting,travel umroh,formal,,1000.0,,,,,,,,2.0,70000000.0,False,24x7,,,False,False
+REQ-01118,train,file_server,kantor konsultan pajak,singkat,10.0,,,,,,,,,20.0,90000000.0,False,standar,,,False,False
+REQ-01119,train,database_erp,distributor sembako,santai,12.0,,,,,,,,,1.0,55000000.0,False,standar,,False,False,False
+REQ-01120,train,virtualization,bank perkreditan rakyat,formal,,,8.0,,,,,,,,130000000.0,False,24x7,rack,True,False,False
+REQ-01121,train,ad_email,perusahaan asuransi,formal,8.0,,,,,,,,,,40000000.0,False,24x7,,True,False,False
+REQ-01122,train,game_server,kreator konten,santai,,,,,,,,50.0,,,35000000.0,False,standar,,,False,False
+REQ-01123,train,file_server,studio desain,formal,60.0,,,,,,,,,1.0,50000000.0,False,standar,,,False,False
+REQ-01124,train,cctv_nvr,gudang,santai,,,,24.0,60.0,,,,,,85000000.0,False,standar,tower,False,True,False
+REQ-01125,train,ad_email,perusahaan asuransi,formal,15.0,,,,,,,,,,28000000.0,False,24x7,,,False,False
+REQ-01126,train,ad_email,kantor hukum,singkat,10.0,,,,,,,,,,27000000.0,False,24x7,tower,False,False,True
+REQ-01127,train,web_hosting,agensi digital,formal,,20000.0,,,,,,,,0.5,85000000.0,False,standar,,True,False,False
+REQ-01128,val,cctv_nvr,mall kecil,santai,,,,48.0,60.0,,,,,,155000000.0,False,24x7,,,False,False
+REQ-01129,val,ad_email,kantor hukum,formal,15.0,,,,,,,,,,60000000.0,False,24x7,,,False,False
+REQ-01130,train,backup_server,kampus,santai,,,,,,,,,,30.0,95000000.0,False,24x7,tower,,True,False
+REQ-01131,train,ai_ml,perusahaan fintech,formal,,,,,,7.0,fine_tuning,,,,,False,standar,rack,True,False,True
+REQ-01132,train,web_hosting,toko online,santai,,2000.0,,,,,,,,0.5,65000000.0,True,standar,,,False,False
+REQ-01133,test,ad_email,sekolah,santai,50.0,,,,,,,,,,65000000.0,False,standar,,,False,False
+REQ-01134,test,di_luar_cakupan,perorangan,formal,,,,,,,,,,,20000000.0,False,standar,,,False,False
+REQ-01135,train,cctv_nvr,hotel,santai,,,,24.0,7.0,,,,,,35000000.0,False,24x7,,,False,False
+REQ-01136,train,game_server,sekolah (ekskul),formal,,,,,,,,20.0,,,60000000.0,True,24x7,rack,True,False,False
+REQ-01137,train,ai_ml,startup AI,santai,,,,,,8.0,inferensi,,,,100000000.0,False,standar,tower,,False,False
+REQ-01138,val,ad_email,kantor pemerintah daerah,formal,200.0,,,,,,,,,,85000000.0,False,24x7,tower,,False,False
+REQ-01139,test,cctv_nvr,pabrik,formal,,,,48.0,30.0,,,,,,85000000.0,True,24x7,,True,False,False
+REQ-01140,train,ai_ml,startup AI,singkat,,,,,,70.0,inferensi,,,,290000000.0,False,24x7,,True,False,False
+REQ-01141,train,cctv_nvr,gudang,santai,,,,8.0,30.0,,,,,,65000000.0,False,24x7,,False,False,True
+REQ-01142,train,cctv_nvr,sekolah,santai,,,,48.0,14.0,,,,,,80000000.0,False,24x7,rack,True,False,False
+REQ-01143,train,web_hosting,agensi digital,formal,,100000.0,,,,,,,,2.0,300000000.0,False,24x7,,,False,False
+REQ-01144,train,database_erp,minimarket berjaringan,santai,25.0,,,,,,,,,4.0,115000000.0,False,24x7,,False,False,False
+REQ-01145,train,backup_server,rumah sakit,formal,,,,,,,,,,50.0,55000000.0,False,standar,,,False,True
+REQ-01146,train,database_erp,klinik,formal,60.0,,,,,,,,,1.0,105000000.0,False,24x7,,False,False,False
+REQ-01147,test,ad_email,kantor hukum,santai,100.0,,,,,,,,,,35000000.0,False,24x7,,False,False,False
+REQ-01148,train,database_erp,klinik,formal,20.0,,,,,,,,,1.0,75000000.0,False,24x7,,False,False,False
+REQ-01149,val,backup_server,rumah sakit,formal,,,,,,,,,,50.0,110000000.0,False,standar,,,False,False
+REQ-01150,test,backup_server,rumah sakit,santai,,,,,,,,,,80.0,200000000.0,False,standar,,False,False,False
+REQ-01151,train,virtualization,software house,santai,,,30.0,,,,,,,,420000000.0,False,standar,,True,False,True
+REQ-01152,train,database_erp,koperasi simpan pinjam,formal,60.0,,,,,,,,,0.5,65000000.0,False,24x7,,False,False,False
+REQ-01153,train,web_hosting,sekolah,santai,,5000.0,,,,,,,,0.5,,False,standar,,True,False,True
+REQ-01154,val,web_hosting,sekolah,formal,,1000.0,,,,,,,,1.0,55000000.0,True,standar,,True,False,False
+REQ-01155,test,web_hosting,travel umroh,singkat,,20000.0,,,,,,,,2.0,95000000.0,False,24x7,,False,False,False
+REQ-01156,train,ai_ml,studio animasi,formal,,,,,,8.0,fine_tuning,,,,55000000.0,False,standar,,,False,False
+REQ-01157,train,file_server,kantor akuntan,singkat,60.0,,,,,,,,,6.0,80000000.0,False,standar,,,False,False
+REQ-01158,test,game_server,warnet esports,formal,,,,,,,,100.0,,,75000000.0,False,24x7,,True,False,False
+REQ-01159,val,backup_server,software house,santai,,,,,,,,,,20.0,60000000.0,False,standar,,True,False,False
+REQ-01160,train,ai_ml,kampus,formal,,,,,,14.0,inferensi,,,,,False,standar,,True,False,True
+REQ-01161,train,file_server,studio desain,formal,15.0,,,,,,,,,6.0,60000000.0,False,standar,tower,False,True,False
+REQ-01162,test,file_server,studio desain,formal,300.0,,,,,,,,,16.0,40000000.0,False,standar,,False,False,False
+REQ-01163,val,web_hosting,media berita lokal,formal,,20000.0,,,,,,,,1.0,45000000.0,False,24x7,tower,,False,False
+REQ-01164,test,file_server,kantor akuntan,santai,100.0,,,,,,,,,30.0,50000000.0,False,standar,rack,True,False,True
+REQ-01165,test,web_hosting,travel umroh,santai,,10000.0,,,,,,,,1.0,40000000.0,False,standar,,True,False,True
+REQ-01166,test,game_server,komunitas game,formal,,,,,,,,20.0,,,23000000.0,False,standar,,False,False,False
+REQ-01167,val,virtualization,kantor pemerintah daerah,formal,,,20.0,,,,,,,,240000000.0,False,24x7,rack,True,False,False
+REQ-01168,train,game_server,sekolah (ekskul),santai,,,,,,,,10.0,,,21000000.0,False,standar,,False,False,False
+REQ-01169,train,file_server,studio desain,formal,25.0,,,,,,,,,20.0,35000000.0,False,standar,tower,,False,False
+REQ-01170,train,file_server,kantor konsultan pajak,formal,5.0,,,,,,,,,4.0,75000000.0,False,24x7,,,False,False
+REQ-01171,train,file_server,sekolah,santai,75.0,,,,,,,,,16.0,90000000.0,False,standar,tower,False,False,False
+REQ-01172,train,database_erp,rumah sakit,singkat,50.0,,,,,,,,,2.0,100000000.0,False,standar,,False,False,False
+REQ-01173,val,cctv_nvr,gudang,santai,,,,100.0,14.0,,,,,,115000000.0,False,24x7,tower,,False,False
+REQ-01174,train,virtualization,kantor pemerintah daerah,formal,,,5.0,,,,,,,,75000000.0,False,24x7,,,False,False
+REQ-01175,val,virtualization,software house,formal,,,20.0,,,,,,,,130000000.0,True,standar,rack,True,False,False
+REQ-01176,train,cctv_nvr,sekolah,formal,,,,24.0,30.0,,,,,,125000000.0,True,24x7,,,False,False
+REQ-01177,test,cctv_nvr,mall kecil,singkat,,,,64.0,14.0,,,,,,135000000.0,False,24x7,,False,False,False
+REQ-01178,test,file_server,UMKM percetakan,formal,50.0,,,,,,,,,6.0,,False,24x7,,True,False,False
+REQ-01179,train,file_server,studio desain,santai,75.0,,,,,,,,,30.0,95000000.0,False,24x7,tower,,False,False
+REQ-01180,test,ai_ml,studio animasi,formal,,,,,,7.0,fine_tuning,,,,90000000.0,False,standar,,,False,False
+REQ-01181,train,cctv_nvr,pabrik,formal,,,,32.0,7.0,,,,,,50000000.0,False,24x7,,,False,True
+REQ-01182,train,database_erp,koperasi simpan pinjam,formal,8.0,,,,,,,,,1.0,50000000.0,False,24x7,,True,False,False
+REQ-01183,test,backup_server,rumah sakit,formal,,,,,,,,,,12.0,,False,standar,tower,,True,True
+REQ-01184,val,cctv_nvr,SPBU,singkat,,,,8.0,30.0,,,,,,50000000.0,False,24x7,,,False,False
+REQ-01185,test,virtualization,bank perkreditan rakyat,formal,,,10.0,,,,,,,,75000000.0,False,standar,,False,False,False
+REQ-01186,train,file_server,kantor akuntan,singkat,200.0,,,,,,,,,16.0,90000000.0,True,standar,,,False,False
+REQ-01187,val,database_erp,distributor sembako,formal,12.0,,,,,,,,,2.0,70000000.0,True,24x7,tower,False,True,False
+REQ-01188,train,file_server,kantor akuntan,formal,12.0,,,,,,,,,30.0,70000000.0,False,standar,,,False,True
+REQ-01189,test,database_erp,pabrik garmen,singkat,15.0,,,,,,,,,4.0,135000000.0,True,24x7,,False,False,False
+REQ-01190,test,file_server,kantor akuntan,formal,200.0,,,,,,,,,40.0,140000000.0,False,standar,,False,False,False
+REQ-01191,train,file_server,kantor notaris,formal,40.0,,,,,,,,,6.0,90000000.0,False,24x7,,False,False,False
+REQ-01192,train,file_server,kantor notaris,santai,12.0,,,,,,,,,20.0,,False,standar,tower,False,False,False
+REQ-01193,train,dev_ci,tim IT internal bank,santai,,,,,,,,,10.0,,65000000.0,False,standar,tower,,False,False
+REQ-01194,train,game_server,sekolah (ekskul),formal,,,,,,,,80.0,,,,False,standar,,,False,False
+REQ-01195,val,file_server,kantor notaris,formal,100.0,,,,,,,,,8.0,45000000.0,False,24x7,,False,False,False
+REQ-01196,test,file_server,kantor notaris,formal,150.0,,,,,,,,,1.0,65000000.0,False,24x7,tower,False,False,False
+REQ-01197,val,dev_ci,startup,singkat,,,,,,,,,8.0,,110000000.0,False,24x7,,True,False,False
+REQ-01198,val,ai_ml,kampus,santai,,,,,,14.0,inferensi,,,,60000000.0,False,standar,tower,False,False,False
+REQ-01199,test,ai_ml,software house,santai,,,,,,8.0,fine_tuning,,,,125000000.0,True,standar,,,False,False
+REQ-01200,test,virtualization,kampus,formal,,,8.0,,,,,,,,125000000.0,False,24x7,,,False,False
