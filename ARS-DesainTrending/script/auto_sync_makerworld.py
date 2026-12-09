@@ -6,7 +6,7 @@ from makerworld_engine import clean_and_score_designs
 from playwright.async_api import async_playwright
 import requests
 
-# Ubah ke URL server API tim AI jika sudah di-deploy (misal: https://api-kalian.up.railway.app/api/sync-makerworld)
+# URL server API tim Fullstack jika nantinya sudah deploy
 AI_SYNC_ENDPOINT = "https://gndlk6lr-8000.asse.devtunnels.ms/api/sync-makerworld"
 SYNC_SECRET_KEY = "rahasia-tim-capstone-2026"
 SYNC_INTERVAL_MINUTES = 2
@@ -29,13 +29,13 @@ def parse_metric(val) -> int:
 async def scrape_once(target_rows: int = 180) -> list[dict]:
   collected = {}
   async with async_playwright() as p:
-    # headless=False wajib agar lolos verifikasi Cloudflare di laptop lokal
+    # headless=False agar lolos Cloudflare 
     browser = await p.chromium.launch(headless=False)
     try:
       context = await browser.new_context(viewport={"width": 1366, "height": 768})
       page = await context.new_page()
 
-      # Lapis 1: Tangkap paket JSON dari network
+      # tangkap JSON dari network
       async def handle_response(response):
         if response.status == 200 and "application/json" in response.headers.get(
             "content-type", ""
@@ -108,7 +108,7 @@ async def scrape_once(target_rows: int = 180) -> list[dict]:
         if len(collected) >= target_rows:
           break
 
-      # Lapis 2 (Cadangan): Baca kartu HTML langsung jika JSON kurang dari 30
+      #  Baca HTML langsung jika JSON kurang dari 30
       if len(collected) < 30:
         print("Menjalankan pembacaan cadangan dari kartu halaman...")
         cards = await page.evaluate("""() => {
@@ -151,7 +151,7 @@ async def scrape_once(target_rows: int = 180) -> list[dict]:
                 "source_url": c["source_url"],
             }
     finally:
-      # Tutup browser setelah selesai agar RAM 8GB laptop tetap lega
+      # tutup browser
       await browser.close()
 
   return list(collected.values())
@@ -170,7 +170,7 @@ def run_sync_cycle():
   df_clean.to_csv("makerworld_scrape.csv", index=False)
   print(f"[OK] {len(df_clean)} desain bersih tersimpan di makerworld_scrape.csv")
 
-  # Kirim JSON terbaru ke server API Tim AI
+  # Kirim JSON terbaru ke server API 
   try:
     payload = {
         "updated_at": now_str,
