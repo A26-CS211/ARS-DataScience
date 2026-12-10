@@ -6,7 +6,7 @@ from makerworld_engine import clean_and_score_designs
 from playwright.async_api import async_playwright
 import requests
 
-# URL server API tim Fullstack jika nantinya sudah deploy
+# URL endpoint backend FastAPI tim AI (URL production)
 AI_SYNC_ENDPOINT = "https://gndlk6lr-8000.asse.devtunnels.ms/api/sync-makerworld"
 SYNC_SECRET_KEY = "rahasia-tim-capstone-2026"
 SYNC_INTERVAL_MINUTES = 2
