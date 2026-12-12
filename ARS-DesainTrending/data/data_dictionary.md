@@ -21,7 +21,7 @@ Hasil scraping halaman *hot score* MakerWorld, sudah dibersihkan dan diberi skor
 | `trend_tier` | str | hasil olahan | `Steady` (<=40), `Rising` (40-75), `Viral` (>75) |
 | `search_corpus` | str | hasil olahan | `title + category + tags`, dipakai untuk TF-IDF pada rekomendasi |
 
-## Ringkasan snapshot
+## Ringkasan
 
 | | |
 |---|---|
